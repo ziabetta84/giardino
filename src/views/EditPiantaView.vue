@@ -69,7 +69,7 @@
         <label class="field-label" for="pianta-soprannome">Soprannome <span class="field-label__opt">facoltativo</span></label>
         <input id="pianta-soprannome" v-model="form.soprannome" type="text" maxlength="60" autocomplete="off"
           placeholder="Es. La rosa della nonna" class="form-input" aria-describedby="pianta-soprannome-hint">
-        <p id="pianta-soprannome-hint" class="field-hint field-hint--sotto">Un nome tuo per riconoscerla a colpo d'occhio. Compare come titolo, con il nome scientifico subito sotto; la scheda del catalogo non cambia.</p>
+        <p id="pianta-soprannome-hint" class="field-hint field-hint--sotto">Un nome tuo per riconoscerla a colpo d'occhio.</p>
 
         <label class="field-label">Varietà</label>
         <input v-model="form.varieta" placeholder="Es. Bianca, Rossa…" class="form-input" style="margin-bottom:10px;">
