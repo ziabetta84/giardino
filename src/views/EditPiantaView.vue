@@ -62,8 +62,15 @@
         </div>
       </div>
 
-      <!-- Varietà e impianto -->
+      <!-- Soprannome, varietà e impianto -->
       <div class="form-card">
+        <!-- Soprannome (29/11/2026, richiesta dalla beta): facoltativo, solo per questa pianta; se c'è fa da titolo
+             sopra il nome scientifico, che resta sempre visibile. -->
+        <label class="field-label" for="pianta-soprannome">Soprannome <span class="field-label__opt">facoltativo</span></label>
+        <input id="pianta-soprannome" v-model="form.soprannome" type="text" maxlength="60" autocomplete="off"
+          placeholder="Es. La rosa della nonna" class="form-input" aria-describedby="pianta-soprannome-hint">
+        <p id="pianta-soprannome-hint" class="field-hint field-hint--sotto">Un nome tuo per riconoscerla a colpo d'occhio.</p>
+
         <label class="field-label">Varietà</label>
         <input v-model="form.varieta" placeholder="Es. Bianca, Rossa…" class="form-input" style="margin-bottom:10px;">
 
@@ -110,7 +117,7 @@ const salvando = ref(false)
 const erroreSalvataggio = ref(null)
 
 const form = ref({
-  voce: '', zona: '', sottozona: '', coltivatoIn: '', varieta: '', impianto: '', impianto_circa: '', note: ''
+  voce: '', zona: '', sottozona: '', coltivatoIn: '', soprannome: '', varieta: '', impianto: '', impianto_circa: '', note: ''
 })
 
 const sottozoneZona = computed(() => {
@@ -139,6 +146,7 @@ onMounted(async () => {
       zona:      p.zona      ?? '',
       sottozona: p.sottozona ?? '',
       coltivatoIn: p.coltivato_in ?? '',
+      soprannome: p.soprannome ?? '',
       varieta:   p.varieta   ?? '',
       impianto:  p.impianto  ?? '',
       impianto_circa: p.impianto_circa ?? '',
@@ -165,6 +173,7 @@ async function salva() {
       zona: form.value.zona,
       sottozona: form.value.sottozona || null,
       coltivato_in: form.value.coltivatoIn || null,
+      soprannome: form.value.soprannome,
       varieta: form.value.varieta || '',
       impianto: form.value.impianto || '',
       impianto_circa: form.value.impianto_circa || '',
@@ -186,4 +195,6 @@ async function salva() {
 .field-hint { font: 400 12px/1.4 var(--font-sans); color: var(--ink-soft); margin: 0 2px 10px; }
 .zona-vuota { margin-bottom: 4px; }
 .zona-vuota .field-hint { margin-bottom: 10px; }
+.field-hint--sotto { margin-top: 6px; }
+.field-label__opt { font-weight: 400; text-transform: none; letter-spacing: 0; }
 </style>

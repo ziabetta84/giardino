@@ -212,7 +212,7 @@ const abbinamentiPerConcime = computed(() => {
     const classifica = classificaConcimiPerFabbisogno(fabbisogno, concimiDisponibili)
       .filter(c => c.distanza <= SOGLIA_DISTANZA)
     if (!classifica.length) continue
-    const nome = store.nomePianta(pianta)
+    const nome = store.titoloPianta(pianta)
     classifica.forEach((c, rango) => {
       const voce = mappa[c.id] ?? (mappa[c.id] = { migliori: [], altri: [] })
       const gruppo = rango === 0 ? voce.migliori : voce.altri

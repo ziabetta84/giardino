@@ -8,7 +8,7 @@ import { stagioneRoma } from '../condivisi/date.js'
 const oggetto = (properties, required = Object.keys(properties)) => ({ type: 'object', properties, required, additionalProperties: false })
 
 export const DEFINIZIONI_STRUMENTI = [
-  { name: 'piante_giardino', strict: true, description: 'Elenco compatto delle piante del giardino dell\'utente: id, nome, zona, sottozona, coltivazione (vaso/terra/acqua). Da usare per trovare la pianta di cui parla l\'utente.', input_schema: oggetto({}) },
+  { name: 'piante_giardino', strict: true, description: 'Elenco compatto delle piante del giardino dell\'utente: id, nome, soprannome (il nome che l\'utente le ha dato, se c\'è), zona, sottozona, coltivazione (vaso/terra/acqua). Da usare per trovare la pianta di cui parla l\'utente.', input_schema: oggetto({}) },
   { name: 'pianta', strict: true, description: 'Scheda completa di una pianta dell\'utente: voce del catalogo (esigenze, manutenzione, avvisi), zona, note e stato di ogni cura (ultima volta, giorni trascorsi, se è in ritardo).', input_schema: oggetto({ id: { type: 'string', description: 'id della pianta da piante_giardino' } }) },
   { name: 'cerca_catalogo', strict: true, description: 'Cerca nel catalogo delle piante per nome comune o scientifico. Restituisce le voci più pertinenti con chiave, nome, nome scientifico e NPK per stagione.', input_schema: oggetto({ testo: { type: 'string' } }) },
   { name: 'consiglia_concime', strict: true, description: 'Confronta il fabbisogno NPK della pianta nella stagione corrente con i concimi in dispensa, con lo stesso criterio dell\'app. Usalo sempre per i consigli di concimazione invece di calcolare a mano.', input_schema: oggetto({ pianta_id: { type: 'string' } }) },
@@ -88,9 +88,9 @@ async function meteoPerCure(db, fetch) {
 
 const ESEGUI = {
   async piante_giardino(_, { db }) {
-    const piante = controlla(await db.from('piante').select('id, taxon_id, cultivar_id, coltivato_in, zone(nome), sottozone(nome)'))
+    const piante = controlla(await db.from('piante').select('*, zone(nome), sottozone(nome)'))
     const v = await voci(db, piante.map(chiave))
-    return piante.map(p => ({ id: p.id, nome: v[chiave(p)]?.nome ?? null, zona: p.zone?.nome ?? null, sottozona: p.sottozone?.nome ?? null, coltivato_in: p.coltivato_in }))
+    return piante.map(p => ({ id: p.id, nome: v[chiave(p)]?.nome ?? null, ...(p.soprannome ? { soprannome: p.soprannome } : {}), zona: p.zone?.nome ?? null, sottozona: p.sottozone?.nome ?? null, coltivato_in: p.coltivato_in }))
   },
   async pianta({ id }, { db, fetch }) {
     const p = controlla(await db.from('piante').select('*, zone(nome, tipo, riparo_pioggia), sottozone(nome, tipo, riparo_pioggia)').eq('id', id).maybeSingle())
@@ -105,7 +105,7 @@ const ESEGUI = {
       const v = valutaCura(p, voce, tipo, { esterno, alRiparo, ...meteo, programmaAutomatico: tipo === 'irrigazione' ? programma : null })
       return { tipo, ultima: p.ultima_cura?.[tipo] ?? null, giorni_trascorsi: Number.isFinite(v.trascorsi) ? v.trascorsi : null, in_ritardo: v.urgente, stato: v.label }
     })
-    return { id: p.id, nome: voce.nome ?? null, nome_scientifico: voce.specie ?? null, zona: p.zone?.nome ?? null, sottozona: p.sottozone?.nome ?? null,
+    return { id: p.id, nome: voce.nome ?? null, nome_scientifico: voce.specie ?? null, soprannome: p.soprannome ?? null, zona: p.zone?.nome ?? null, sottozona: p.sottozone?.nome ?? null,
       coltivato_in: p.coltivato_in, all_aperto: esterno, al_riparo_dalla_pioggia: esterno && alRiparo, varieta: p.varieta, impianto: p.impianto ?? p.impianto_circa, note: p.note,
       voce: { descrizione: voce.descrizione, esigenze: voce.esigenze, manutenzione: voce.manutenzione, coltivazione: voce.coltivazione,
         vaso: voce.vaso, alert: voce.alert, livelli: voce.livelli }, cure }

@@ -281,7 +281,7 @@ const piantaPerZona = computed(() => {
   for (const [id, p] of Object.entries(store.piante)) {
     const zona = p.zona ?? 'Altro'
     if (!gruppi[zona]) gruppi[zona] = []
-    const nomeSpecie = store.nomePianta(p)
+    const nomeSpecie = store.titoloPianta(p)
     gruppi[zona].push({ id, nomeSpecie, etichetta: p.varieta ? `${nomeSpecie} — ${p.varieta}` : nomeSpecie })
   }
   return gruppi
@@ -304,7 +304,7 @@ const gruppi = computed(() => {
     return {
       piantaId,
       isGenerale:  piantaId === 'generale',
-      nomeSpecie:  pianta ? store.nomePianta(pianta) : piantaId,
+      nomeSpecie:  pianta ? store.titoloPianta(pianta) : piantaId,
       zona:        pianta?.zona ?? null,
       sottozona:   pianta?.sottozona ?? null,
       coltivatoIn: pianta?.coltivato_in ?? null,

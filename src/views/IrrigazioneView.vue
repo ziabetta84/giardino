@@ -163,7 +163,7 @@ function pianteDellaZona(nomeZona, nomeSottozona) {
   return piante.value.filter(p => p.zona === nomeZona && (p.sottozona ?? null) === nomeSottozona)
 }
 function nomeSpecie(p) {
-  return store.nomePianta(p)
+  return store.titoloPianta(p)
 }
 
 const programmaGiardino = computed(() => store.programmiIrrigazione?.giardino ?? null)

@@ -4,7 +4,7 @@
          (spostamento di più piante insieme, pagina Piante). -->
     <component :is="selezionabile ? 'label' : RouterLink" v-bind="selezionabile ? {} : { to: `/piante/${pianta.id}` }" class="pr__link">
       <input v-if="selezionabile" type="checkbox" class="pr__check" :checked="selezionata" @change="$emit('alterna')"
-        :aria-label="`Seleziona ${store.nomePianta(pianta)}`">
+        :aria-label="`Seleziona ${store.titoloPianta(pianta)}`">
       <div class="pr__thumb" :style="urgente ? 'background:var(--rose-tile)' : 'background:var(--olive-tile)'">
         <img v-if="thumbEffettivo" :src="thumbEffettivo" alt="" loading="lazy">
         <Icon v-else :name="urgente ? 'campanella' : 'foglia'" class="pr__thumb-ico" />
@@ -13,8 +13,15 @@
         </div>
       </div>
       <div class="pr__body">
-        <div class="pr__name"><NomeScientifico :nome="store.nomePianta(pianta)" /></div>
-        <div v-if="nomeComune" class="pr__comune">{{ nomeComune }}</div>
+        <!-- Con un soprannome (29/11/2026) il titolo è il soprannome, e nome scientifico e nome comune vanno sotto -->
+        <template v-if="pianta.soprannome">
+          <div class="pr__name">{{ pianta.soprannome }}</div>
+          <div class="pr__comune"><NomeScientifico :nome="store.nomePianta(pianta)" /><template v-if="nomeComune"> · {{ nomeComune }}</template></div>
+        </template>
+        <template v-else>
+          <div class="pr__name"><NomeScientifico :nome="store.nomePianta(pianta)" /></div>
+          <div v-if="nomeComune" class="pr__comune">{{ nomeComune }}</div>
+        </template>
         <div v-if="pianta.varieta" class="pr__var">
           {{ pianta.varieta }}
         </div>

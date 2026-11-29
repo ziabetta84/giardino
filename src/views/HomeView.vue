@@ -437,7 +437,7 @@ const daFareOggi = computed(() => {
   const items = []
   for (const [id, p] of Object.entries(store.piante)) {
     const sp = store.vocePianta(p)
-    const nomeSpecie = store.nomePianta(p)
+    const nomeSpecie = store.titoloPianta(p)
     const contesto = contestoPianta(p, id)
     // Potatura non è più una cura a urgenza (resta registrabile nella scheda
     // pianta): il feed valuta solo i tipi con cadenza (vedi tipiCuraPianta).

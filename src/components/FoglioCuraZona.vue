@@ -153,7 +153,7 @@ function scegliConcime(id) {
 
 const gruppi = computed(() => classificaCuraZona({
   piante: store.piante, zona: props.zona, sottozona: props.sottozona, tipo: tipo.value,
-  vocePianta: store.vocePianta, nomePianta: store.nomePianta,
+  vocePianta: store.vocePianta, nomePianta: store.titoloPianta,
   programmi: store.programmiIrrigazione, concimi: store.concimi,
   riceveLaPioggia: store.piantaRiceveLaPioggia, pioggiaCaduta: store.pioggiaCaduta,
   concimeId: tipo.value === 'concimazione' ? concimeId.value : null,

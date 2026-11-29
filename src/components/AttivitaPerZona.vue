@@ -47,7 +47,7 @@ function conta(zona, sottozona) {
   if (!totale) return null
   const g = classificaCuraZona({
     piante: store.piante, zona, sottozona, tipo: props.tipo,
-    vocePianta: store.vocePianta, nomePianta: store.nomePianta,
+    vocePianta: store.vocePianta, nomePianta: store.titoloPianta,
     programmi: store.programmiIrrigazione, concimi: store.concimi,
     riceveLaPioggia: store.piantaRiceveLaPioggia, pioggiaCaduta: store.pioggiaCaduta,
   })

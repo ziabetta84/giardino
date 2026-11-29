@@ -7,6 +7,7 @@
 import { useDatiStore } from '@/stores/dati'
 import { useSupabase } from '@/composables/useSupabase'
 import { colonneDaChiave } from '@/utils/catalogo'
+import { normalizzaSoprannome } from '@/utils/soprannome'
 
 function oggi() {
   return new Date().toISOString().split('T')[0]
@@ -22,7 +23,7 @@ export function usePianteApi() {
   // ("t:<uuid>" o "c:<uuid>", fase 6 del modello tassonomico): la pianta punta
   // a un taxon o a una cultivar (la vecchia colonna specie è stata tolta nella
   // fase 7).
-  async function salvaPianta({ id, isNuova, voce, zona, sottozona, coltivato_in, varieta, impianto, impianto_circa, note }) {
+  async function salvaPianta({ id, isNuova, voce, zona, sottozona, coltivato_in, soprannome, varieta, impianto, impianto_circa, note }) {
     const colonne = colonneDaChiave(voce)
     if (!colonne) throw new Error('voce del catalogo mancante')
     const zonaId = store.zone?.[zona]?.id ?? null
@@ -32,6 +33,8 @@ export function usePianteApi() {
       ...colonne, zona_id: zonaId, sottozona_id: sottozonaId,
       varieta: varieta || '', impianto: impianto || '', impianto_circa: impianto_circa || '',
       note: note || '', coltivato_in: coltivato_in || null,
+      // Vuoto o solo spazi = nessun soprannome (null): il vincolo del database rifiuta stringhe vuote e spazi ai lati.
+      soprannome: normalizzaSoprannome(soprannome),
     }
 
     // spostata_il la scrive il database (trigger piante_data_spostamento) quando
@@ -51,7 +54,7 @@ export function usePianteApi() {
       [id]: {
         voce, zona, sottozona: sottozona || null,
         varieta: riga.varieta, impianto: riga.impianto, impianto_circa: riga.impianto_circa,
-        note: riga.note, coltivato_in: riga.coltivato_in,
+        note: riga.note, coltivato_in: riga.coltivato_in, soprannome: riga.soprannome,
         ultima_cura: isNuova ? {} : (precedente?.ultima_cura ?? {}),
         ultimo_concime_id: isNuova ? null : (precedente?.ultimo_concime_id ?? null),
         spostata_il: spostataIl,
