@@ -116,7 +116,7 @@ col_ids = [r["col_id"] for r in righe]
 with open(rollback, "w", encoding="utf-8") as f:
     f.write(f"""-- Rollback dei taxon aggiunti per le pagine RHS (supabase/migrations/20261123120000_rhs_taxa_nuovi_1.sql e 20261123120100_rhs_taxa_nuovi_2.sql).
 -- Toglie le {len(righe)} righe con nota '{NOTA}' e col_id dell'elenco qui sotto. Rifiutato se una scheda, una
--- cultivar, una pianta, un nome comune o una riga di mappa_specie punta a uno di questi taxa, se un altro taxon li usa
+-- cultivar, una pianta, o un nome comune punta a uno di questi taxa, se un altro taxon li usa
 -- come padre o accettato, o se le righe non sono esattamente quelle attese.
 -- Uso: psql "$URL" -X -1 -v ON_ERROR_STOP=1 -f scripts/rhs-import/rollback_rhs_taxa_nuovi.sql (poi vacuum di public.taxa)
 do $rollback$
@@ -134,8 +134,7 @@ begin
   select (select count(*) from public.schede where taxon_id in (select id from rhs_via_id))
        + (select count(*) from public.cultivar where taxon_id in (select id from rhs_via_id))
        + (select count(*) from public.piante where taxon_id in (select id from rhs_via_id))
-       + (select count(*) from public.nomi_comuni where taxon_id in (select id from rhs_via_id))
-       + (select count(*) from public.mappa_specie where taxon_id in (select id from rhs_via_id)) into n;
+       + (select count(*) from public.nomi_comuni where taxon_id in (select id from rhs_via_id)) into n;
   if n > 0 then raise exception 'righe che puntano ai taxa da togliere: %, rollback rifiutato', n; end if;
   select count(*) into n from public.taxa t
    where t.id not in (select id from rhs_via_id)
