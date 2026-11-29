@@ -77,6 +77,7 @@ export function mappaPiante(righePiante, zonaNomePerId, sottozonaNomePerId) {
     impianto_circa: p.impianto_circa,
     note: p.note,
     coltivato_in: p.coltivato_in,
+    soprannome: p.soprannome ?? null,
     ultima_cura: p.ultima_cura ?? {},
     ultimo_concime_id: p.ultimo_concime_id ?? null,
     spostata_il: p.spostata_il ?? null,
@@ -302,6 +303,11 @@ export const useDatiStore = defineStore('dati', () => {
     const voce = vocePianta(pianta)
     return voce?.specie || voce?.nome || 'Pianta'
   }
+  // Il nome con cui l'utente riconosce la sua pianta: il soprannome che le ha dato, se c'è (29/11/2026),
+  // altrimenti il nome scientifico come in nomePianta. Per titoli ed elenchi; il catalogo usa nomePianta.
+  function titoloPianta(pianta) {
+    return pianta?.soprannome || nomePianta(pianta)
+  }
   function nomeComunePianta(pianta) {
     return nomeComuneVoce(vocePianta(pianta))
   }
@@ -362,5 +368,5 @@ export const useDatiStore = defineStore('dati', () => {
     return slug ? `zona-${slug}` : 'pin'
   }
 
-  return { piante, catalogo, zone, sottozone, progetti, settings, concimi, programmiIrrigazione, meteo, pioggiaCaduta, piantaEsterna, piantaAlRiparo, piantaRiceveLaPioggia, contestoMeteoPianta, loading, errore, caricaTutto, aggiorna, caricaMeteo, caricaVoci, aggiungiVoci, vocePianta, nomePianta, nomeComunePianta, iconaZona, iconaSottozona }
+  return { piante, catalogo, zone, sottozone, progetti, settings, concimi, programmiIrrigazione, meteo, pioggiaCaduta, piantaEsterna, piantaAlRiparo, piantaRiceveLaPioggia, contestoMeteoPianta, loading, errore, caricaTutto, aggiorna, caricaMeteo, caricaVoci, aggiungiVoci, vocePianta, nomePianta, titoloPianta, nomeComunePianta, iconaZona, iconaSottozona }
 })

@@ -273,14 +273,15 @@ const pianteFiltrate = computed(() => {
     lista = lista.filter(p => p.sottozona === filtroSottozona.value)
   if (cerca.value.trim()) {
     const q = normalizzaApici(cerca.value.toLowerCase())
-    // Anche su varietà, nome e nome scientifico della voce del catalogo: sono i
-    // dati che la riga mostra in evidenza, quelli con cui un utente con più
-    // piante della stessa specie le distingue.
+    // Anche su soprannome, varietà, nome e nome scientifico della voce del
+    // catalogo: sono i dati che la riga mostra in evidenza, quelli con cui un
+    // utente con più piante della stessa specie le distingue.
     lista = lista.filter(p => {
       const nomeComune = store.vocePianta(p)?.nome ?? ''
       const scientifico = store.vocePianta(p)?.specie ?? ''
       return p.id.includes(q) ||
         normalizzaApici(scientifico.toLowerCase()).includes(q) ||
+        normalizzaApici((p.soprannome ?? '').toLowerCase()).includes(q) ||
         normalizzaApici((p.varieta ?? '').toLowerCase()).includes(q) ||
         normalizzaApici(nomeComune.toLowerCase()).includes(q)
     })

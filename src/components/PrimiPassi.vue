@@ -98,7 +98,7 @@ onUnmounted(() => { if (appenaConfermato.value) esitoLink.value = null })
 const meteoOggi = computed(() => store.meteo?.[0] ?? null)
 const nomiZone = computed(() => Object.values(store.zone ?? {}).map(z => z.nome).filter(Boolean))
 const primaPianta = computed(() => Object.values(store.piante ?? {})[0] ?? null)
-const nomePrima = computed(() => primaPianta.value ? store.nomePianta(primaPianta.value) : 'la tua pianta')
+const nomePrima = computed(() => primaPianta.value ? store.titoloPianta(primaPianta.value) : 'la tua pianta')
 
 const passi = computed(() => [
   {

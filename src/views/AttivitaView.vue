@@ -194,7 +194,7 @@ const attivita = computed(() => {
   const items = []
   for (const [id, p] of Object.entries(store.piante)) {
     const sp = store.vocePianta(p)
-    const nomeSpecie = store.nomePianta(p)
+    const nomeSpecie = store.titoloPianta(p)
     const programmaAutomatico = programmaIrrigazioneEffettivo(id, p.zona, p.sottozona, store.programmiIrrigazione)?.ogniGiorni ?? null
     const contesto = { ...store.contestoMeteoPianta(p), programmaAutomatico }
     // La potatura non ha cadenza temporale: è un'etichetta testuale,

@@ -44,8 +44,10 @@
             <span class="chip chip--on-photo"><Icon :name="pianta.sottozona ? store.iconaSottozona(pianta.zona, pianta.sottozona) : store.iconaZona(pianta.zona)" />{{ pianta.zona }}{{ pianta.sottozona ? ' · ' + pianta.sottozona : '' }}</span>
             <span v-if="pianta.coltivato_in" class="chip chip--ic chip--on-photo" :title="labelColtivatoIn(pianta.coltivato_in)" :aria-label="labelColtivatoIn(pianta.coltivato_in)"><Icon :name="iconaColtivatoIn(pianta.coltivato_in)" /></span>
           </span>
-          <h1 class="pname"><NomeScientifico v-if="specie?.specie" :nome="specie.specie" /><template v-else>{{ store.nomePianta(pianta) }}</template><span v-if="varietaTitolo" class="varieta">&nbsp;{{ varietaTitolo }}</span></h1>
-          <p v-if="nomeComune" class="nome-comune">{{ nomeComune }}</p>
+          <!-- Con un soprannome (29/11/2026) il titolo è il soprannome; nome scientifico e nome comune scendono di un gradino -->
+          <h1 v-if="soprannome" class="pname">{{ soprannome }}</h1>
+          <component :is="soprannome ? 'p' : 'h1'" :class="soprannome ? 'nome-comune' : 'pname'"><NomeScientifico v-if="specie?.specie" :nome="specie.specie" /><template v-else>{{ store.nomePianta(pianta) }}</template><span v-if="varietaTitolo" class="varieta">&nbsp;{{ varietaTitolo }}</span></component>
+          <p v-if="nomeComune" :class="soprannome ? 'pbino' : 'nome-comune'">{{ nomeComune }}</p>
           <p v-if="nomiAlternativi" class="pbino">Detta anche {{ nomiAlternativi }}</p>
           <p v-if="nomeNoto" class="pbino">Già nota come <NomeScientifico :nome="nomeNoto" /></p>
           <p v-if="specie?.gruppo" class="pbino">Gruppo {{ specie.gruppo }}</p>
@@ -70,8 +72,10 @@
               <span class="chip"><Icon :name="pianta.sottozona ? store.iconaSottozona(pianta.zona, pianta.sottozona) : store.iconaZona(pianta.zona)" />{{ pianta.zona }}{{ pianta.sottozona ? ' · ' + pianta.sottozona : '' }}</span>
               <span v-if="pianta.coltivato_in" class="chip chip--ic" :title="labelColtivatoIn(pianta.coltivato_in)" :aria-label="labelColtivatoIn(pianta.coltivato_in)"><Icon :name="iconaColtivatoIn(pianta.coltivato_in)" /></span>
             </span>
-            <h1 class="phead-text__name"><NomeScientifico v-if="specie?.specie" :nome="specie.specie" /><template v-else>{{ store.nomePianta(pianta) }}</template><span v-if="varietaTitolo" class="varieta">&nbsp;{{ varietaTitolo }}</span></h1>
-            <p v-if="nomeComune" class="nome-comune">{{ nomeComune }}</p>
+            <!-- Con un soprannome (29/11/2026) il titolo è il soprannome; nome scientifico e nome comune scendono di un gradino -->
+            <h1 v-if="soprannome" class="phead-text__name">{{ soprannome }}</h1>
+            <component :is="soprannome ? 'p' : 'h1'" :class="soprannome ? 'nome-comune' : 'phead-text__name'"><NomeScientifico v-if="specie?.specie" :nome="specie.specie" /><template v-else>{{ store.nomePianta(pianta) }}</template><span v-if="varietaTitolo" class="varieta">&nbsp;{{ varietaTitolo }}</span></component>
+            <p v-if="nomeComune" :class="soprannome ? 'phead-text__bino' : 'nome-comune'">{{ nomeComune }}</p>
             <p v-if="nomiAlternativi" class="phead-text__bino">Detta anche {{ nomiAlternativi }}</p>
             <p v-if="nomeNoto" class="phead-text__bino">Già nota come <NomeScientifico :nome="nomeNoto" /></p>
             <p v-if="specie?.gruppo" class="phead-text__bino">Gruppo {{ specie.gruppo }}</p>
@@ -210,7 +214,7 @@
 
     <LightboxFoto
       :foto="luce"
-      :titolo="pianta ? store.nomePianta(pianta) : ''"
+      :titolo="pianta ? store.titoloPianta(pianta) : ''"
       :ha-precedente="indiceLuce > 0"
       :ha-successivo="indiceLuce < fotoPianta.length - 1"
       :indice="indiceLuce"
@@ -296,7 +300,7 @@ const slides    = computed(() => (hasPhotos.value ? fotoPianta.value : (fotoHero
 // uno screen reader sentiva testo identico per ogni slide. Con più di una
 // foto si numera; con una sola il nome basta.
 function altFoto(i) {
-  const nome = pianta.value ? store.nomePianta(pianta.value) : ''
+  const nome = pianta.value ? store.titoloPianta(pianta.value) : ''
   return slides.value.length > 1 ? `${nome} — foto ${i + 1}` : nome
 }
 
@@ -395,6 +399,7 @@ const nomiAlternativi = computed(() => {
 
 // Il nome con cui la pianta era conosciuta, quando è collegata a un sinonimo: la pagina mostra il nome accettato
 const nomeNoto = computed(() => specie.value?.nome_noto ?? '')
+const soprannome = computed(() => pianta.value?.soprannome || null)
 const varietaTitolo = computed(() => varietaNelTitolo(specie.value, pianta.value?.varieta))
 // Da quale livello vengono descrizione e cure, quando non sono della voce stessa («del genere Hedera»)
 const livelloDescrizione = computed(() => etichettaLivello(specie.value?.livelli?.descrizione))
