@@ -30,6 +30,9 @@ from confronta_catalogo import norm_nome, norm_ep  # noqa: E402
 DATA = '23/11/2026'
 ABBINAMENTI = os.path.join(HERE, 'dati', 'col_abbinamenti_rhs_assenti.tsv')
 AGGANCI = os.path.join(HERE, 'dati', 'rhs_agganci_decisi.tsv')
+# Revisione del 29/11/2026 (Roberta, 01/12): cultivar già nel catalogo con un'altra grafia o sotto un altro genere, e
+# nomi di specie o nomi comuni scritti come cultivar. Si tolgono per rhs_id, con il motivo nelle scartate.
+REVISIONE = os.path.join(HERE, 'dati', 'cultivar_taxa_nuovi_revisione.tsv')
 # Pagine di rhs_agganci_decisi.tsv senza «taxon_scheda» (note del lotto 5, 26/11/2026), risolte con il criterio di
 # disambiguazione: None = vale il nome trovato in COL (specie accettata a sé, punto 2); un nome = la pianta che la
 # pagina descrive davvero (punto 4; un genere quando la cultivar è un ibrido di genere).
@@ -95,12 +98,15 @@ def main():
         a = per_id.get(t['accettato_id']) if t['accettato_id'] else None
         return (a or t)['nome_scientifico']
     agganci = {a['rhs_id']: a for a in tsv(AGGANCI)}
+    revisione = {r['rhs_id']: r for r in tsv(REVISIONE)}
 
     righe, scartate, viste = [], [], set()
     for a in tsv(ABBINAMENTI):
         if a['tipo'] != 'cultivar' or a['esito'] not in ('accettato', 'sinonimo'):
             continue
         rhs_id, titolo = a['rhs_id'], a['titolo']
+        if rhs_id in revisione:
+            scartate.append((rhs_id, titolo, 'revisione del 29/11: ' + revisione[rhs_id]['problema'])); continue
         r = leggi_titolo(titolo)
         ep = r['epiteto']
         if not ep or SERIE_MISCUGLIO.search(titolo) or r['serie']:

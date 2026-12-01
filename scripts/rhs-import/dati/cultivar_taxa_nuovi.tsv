@@ -1,119 +1,78 @@
 rhs_id	titolo	taxon	stato	epiteto	gruppo	commerciale	slug	taxon_id	origine
 3890	Citrus × limonia 'Myer's Lemon'	Citrus limonia	synonym	Myer's Lemon			citrus-limonia-myer-s-lemon	102082b8-ac68-444b-962f-06fe1e145802	nome trovato in COL
 9575	Juniperus davurica 'Expansa Variegata'	Juniperus davurica	synonym	Expansa Variegata			juniperus-davurica-expansa-variegata	633aaf3e-db90-44ca-abd1-82a4ee75bc90	nome trovato in COL
-12639	Philadelphus × cymosus 'Voie Lactee'	Philadelphus × cymosus	accepted	Voie Lactee			philadelphus-cymosus-voie-lactee	cbce2889-6148-47ec-bfc6-bbfaa4c55861	nome trovato in COL
-12650	Philadelphus × lemoinei 'Belle Etoile'	Philadelphus × lemoinei	accepted	Belle Etoile			philadelphus-lemoinei-belle-etoile	bbdccead-0b3b-4930-b9a9-55c11a2fd51e	nome trovato in COL
-15827	Rhoicissus rhomboidea 'Ellen Danica'	Rhoicissus rhomboidea	accepted	Ellen Danica			rhoicissus-rhomboidea-ellen-danica	3d27e9db-88c1-430a-a9c0-09c551104595	nome trovato in COL
 27840	Berberis media 'Park Jewel'	Berberis × media	accepted	Park Jewel			berberis-media-park-jewel	f801709b-60b4-4a29-b8be-fa7d65ec7adc	nome trovato in COL
 28604	Camellia × williamsii 'Tristram Carlyon'	Camellia williamsii	accepted	Tristram Carlyon			camellia-williamsii-tristram-carlyon	7dabaf57-fda8-465a-b74a-cc689bbe3223	nome trovato in COL
 29360	Cistus × purpureus 'Albus'	Cistus purpureus	accepted	Albus			cistus-purpureus-albus	0b64bc63-aa48-4ee7-8164-e224c623785b	nome trovato in COL
 39312	Rosa hugonis 'Plenissima'	Rosa hugonis	accepted	Plenissima			rosa-hugonis-plenissima	facf669e-ec25-45bc-a6b4-e667b2e18860	nome trovato in COL
-40504	Heuchera alba 'Bridget Bloom'	Heuchera alba	accepted	Bridget Bloom			heuchera-alba-bridget-bloom	acc6dfd2-85a2-4bd0-838f-fe2e9fa444ab	nome trovato in COL
 40577	Horminum pyrenaicum 'Albiflorum'	Horminum pyrenaicum	accepted	Albiflorum			horminum-pyrenaicum-albiflorum	48b61f13-b0d5-4bca-86fc-3ca28316d49e	nome trovato in COL
 42140	Phyllitis scolopendrium (Laceratum Group) 'Kayes Variety'	Phyllitis scolopendrium	synonym	Kayes Variety	Laceratum Group		phyllitis-scolopendrium-kayes-variety	1e8d61fc-e643-4d24-a775-777f37f50826	nome trovato in COL
 50783	Erica × darleyensis 'Cherry Stevens'	Erica darleyensis	accepted	Cherry Stevens			erica-darleyensis-cherry-stevens	4f17065a-d3dd-433e-ac31-bd9c27b12b4d	nome trovato in COL
 54447	Arum pictum 'Taff's Form'	Arum pictum	accepted	Taff's Form			arum-pictum-taff-s-form	80145888-da6c-4981-ac70-a4c99021b9ae	nome trovato in COL
-56983	Malus × gloriosa 'Oekonomierat Echtermeyer'	Malus × gloriosa	accepted	Oekonomierat Echtermeyer			malus-gloriosa-oekonomierat-echtermeyer	b08b49e3-fd12-48c0-899b-3ec69a7a2de5	nome trovato in COL
-65436	Tristagma 'Rolf Fiedler'	Tristagma	accepted	Rolf Fiedler			tristagma-rolf-fiedler	f026da86-58a2-4218-a206-2531312e3cd3	nome trovato in COL
 66614	Physocarpus ribesifolius 'Aureus'	Physocarpus ribesifolius	synonym	Aureus			physocarpus-ribesifolius-aureus	2a2bb8f7-d5ce-4dac-9748-78ecb3ca26d0	nome trovato in COL
-70498	Minuartia verna subsp. caespitosa 'Aurea'	Minuartia verna var. caespitosa	synonym	Aurea			minuartia-verna-var-caespitosa-aurea	29158c55-e909-4ea7-9283-8041d856cd87	nome trovato in COL
 70895	×Fatshedera lizei 'Lemon and Lime'	Fatshedera lizei	accepted	Lemon and Lime			fatshedera-lizei-lemon-and-lime	7349f35e-89f1-4915-bac8-bc265b440ebf	nome trovato in COL
 71498	Artemisia kitadakensis 'Guizhou'	Artemisia kitadakensis	accepted	Guizhou			artemisia-kitadakensis-guizhou	641e3ce7-f159-445a-b9a4-3ff7835f460d	nome trovato in COL
 72563	Geranium × cantabrigiense 'Ingwersen'	Geranium cantabrigiense	accepted	Ingwersen			geranium-cantabrigiense-ingwersen	763b4c2c-b491-4ddd-bcc3-7b83881699a4	nome trovato in COL
 81371	Juniperus × pfitzeriana 'Old Gold Carbery'	Juniperus pfitzeriana	accepted	Old Gold Carbery			juniperus-pfitzeriana-old-gold-carbery	2946bea1-f3de-496c-96d3-3b0aa0611875	nome trovato in COL
 84175	×Fatshedera lizei 'Maculata'	Fatshedera lizei	accepted	Maculata			fatshedera-lizei-maculata	7349f35e-89f1-4915-bac8-bc265b440ebf	nome trovato in COL
 87338	Juniperus davurica 'Expansa Albopicta'	Juniperus davurica	synonym	Expansa Albopicta			juniperus-davurica-expansa-albopicta	633aaf3e-db90-44ca-abd1-82a4ee75bc90	nome trovato in COL
-88678	Sorbus fruticosa 'Koehneana'	Sorbus koehneana	accepted	Koehneana			sorbus-koehneana-koehneana	d6749446-ae76-48c9-881b-cd94589a6c33	aggancio deciso
-91996	Lychnis × arkwrightii 'Vesuvius'	Lychnis × arkwrightii	provisionally accepted	Vesuvius			lychnis-arkwrightii-vesuvius	8bc872f2-9d42-4c3d-b71b-fe6baa36ab2f	nome trovato in COL
-93404	Epimedium × versicolor 'Versicolor'	Epimedium versicolor	synonym	Versicolor			epimedium-versicolor-versicolor	3d0ad497-b070-4133-8873-a94417b29c0e	nome trovato in COL
 96551	Doronicum plantagineum 'Excelsum'	Doronicum plantagineum	accepted	Excelsum			doronicum-plantagineum-excelsum	a705ecc8-e956-4dd9-ac29-6b8de650282f	nome trovato in COL
-97792	×Halimiocistus wintonensis 'Merrist Wood Cream'	× Halimiocistus × wintonensis	provisionally accepted	Merrist Wood Cream			halimiocistus-wintonensis-merrist-wood-cream	fe8e4333-fbba-497c-910a-e9f520684188	nome trovato in COL
 98132	Cistus × purpureus 'Betty Taudevin'	Cistus purpureus	accepted	Betty Taudevin			cistus-purpureus-betty-taudevin	0b64bc63-aa48-4ee7-8164-e224c623785b	nome trovato in COL
 99241	×Halimiocistus 'Ingwersenii'	Halimiocistus	synonym	Ingwersenii			halimiocistus-ingwersenii	9fd05530-048c-4658-833e-682a550bdeec	nome trovato in COL
 99441	Deutzia × magnifica 'Rubra'	Deutzia magnifica	accepted	Rubra			deutzia-magnifica-rubra	b6616d0f-9d46-4b18-b6dc-229c511e2d0c	nome trovato in COL
-102549	Solenopsis 'Fairy Carpet'	Solenopsis	accepted	Fairy Carpet			solenopsis-fairy-carpet	31ef974b-3d53-4d50-87d9-05718451d1ff	nome trovato in COL
 103340	Iris virginica 'De Luxe'	Iris virginica	accepted	De Luxe			iris-virginica-de-luxe	9b57e705-7d30-4ed5-b1b9-aca3bedc50fe	nome trovato in COL
 103745	Erica × darleyensis 'Molten Silver'	Erica darleyensis	accepted	Molten Silver			erica-darleyensis-molten-silver	4f17065a-d3dd-433e-ac31-bd9c27b12b4d	nome trovato in COL
 106017	Rheum × hybridum 'Reed's Early'	Rheum hybridum	accepted	Reed's Early			rheum-hybridum-reed-s-early	67540059-6ea7-4c96-8ef0-84210e91f4b7	nome trovato in COL
 107609	Santolina neapolitana 'Bowles Lemon'	Santolina neapolitana	accepted	Bowles Lemon			santolina-neapolitana-bowles-lemon	bbabb968-31bb-47a6-a636-827b30cce2e9	nome trovato in COL
 108810	Meconopsis × sheldonii 'Corrennie'	Meconopsis × sheldonii	accepted	Corrennie			meconopsis-sheldonii-corrennie	90ea633c-14c3-4ce5-8831-c5921eb00ec4	nome trovato in COL
 113690	Chaenomeles superba 'Moerloosii'	Chaenomeles × superba	accepted	Moerloosii			chaenomeles-superba-moerloosii	a85bbddd-b011-4346-a5f0-5ce209928107	nome trovato in COL
-114304	Grevillea alpina 'Juniperina'	Grevillea alpina	accepted	Juniperina			grevillea-alpina-juniperina	10fc6015-9d38-4eb3-a9ea-ab777e5ac93f	nome trovato in COL
 114646	Sorbus glabrescens 'Roseoalba'	Sorbus glabrescens	synonym	Roseoalba			sorbus-glabrescens-roseoalba	6d7b9ed5-241a-482c-94da-749449334bc7	nome trovato in COL
 115567	×Fatshedera lizei 'Argenteovariegata'	Fatshedera lizei	accepted	Argenteovariegata			fatshedera-lizei-argenteovariegata	7349f35e-89f1-4915-bac8-bc265b440ebf	nome trovato in COL
 115759	Veronica teucrium 'Crater Lake'	Veronica teucrium	accepted	Crater Lake			veronica-teucrium-crater-lake	47d8aeb4-812a-46a5-90ed-2df2c17de04d	nome trovato in COL
 116661	Pedilanthus tithymaloides 'Variegatus'	Pedilanthus tithymaloides	synonym	Variegatus			pedilanthus-tithymaloides-variegatus	4fc38074-1e50-4051-a241-4bbcf457826c	nome trovato in COL
 117847	Meconopsis × sheldonii 'Miss Jebb'	Meconopsis × sheldonii	accepted	Miss Jebb			meconopsis-sheldonii-miss-jebb	90ea633c-14c3-4ce5-8831-c5921eb00ec4	nome trovato in COL
 119074	Juniperus × pfitzeriana 'Blaauw'	Juniperus pfitzeriana	accepted	Blaauw			juniperus-pfitzeriana-blaauw	2946bea1-f3de-496c-96d3-3b0aa0611875	nome trovato in COL
-120655	Achimenes patens 'Major'	Achimenes patens	accepted	Major			achimenes-patens-major-2	95524156-b4d0-423f-8f87-23e6549975f8	nome trovato in COL
 126442	Grevillea banksii 'Canberra Hybrid'	Grevillea banksii	accepted	Canberra Hybrid			grevillea-banksii-canberra-hybrid	033e0224-f3ac-46e9-b66a-6a8bcae38689	nome trovato in COL
-126682	Galanthus caucasicus 'Mrs McNamara'	Galanthus caucasicus	synonym	Mrs McNamara			galanthus-caucasicus-mrs-mcnamara	dbeb6902-c9a8-48e4-82eb-2608aab333bf	nome trovato in COL
-129220	Citrus bergamia 'Bergamot'	Citrus × bergamia	synonym	Bergamot			citrus-bergamia-bergamot	bb909f0c-f09c-4007-8a64-6b555197c266	nome trovato in COL
 135269	×Sorbaronia fallax 'Ivan's Beauty'	Sorbaronia × fallax	accepted	Ivan's Beauty			sorbaronia-fallax-ivan-s-beauty	02ef7001-7ec6-4c21-b52f-fe45a573aefa	nome trovato in COL
-138980	Abelia zanderi 'Sherwoodii'	Abelia × grandiflora	synonym	Sherwoodii			abelia-grandiflora-sherwoodii	5e3e6e57-12a8-452d-8bbb-0f3774fdd3c0	aggancio deciso
 139612	Rhaphiolepis × delacourii 'Spring Time'	Rhaphiolepis delacourii	synonym	Spring Time			rhaphiolepis-delacourii-spring-time	230f0dd2-0d1d-4094-9084-160590bce302	nome trovato in COL
 140335	Coleonema pulchrum 'Golden Sunset'	Coleonema pulchrum	accepted	Golden Sunset			coleonema-pulchrum-golden-sunset	0b671bb1-0dff-438c-866e-8d2e9f293073	nome trovato in COL
-151779	Rhododendron loderi 'Sir Edmund'	Rhododendron × loderi	accepted	Sir Edmund			rhododendron-loderi-sir-edmund-2	d2f232b0-1687-413e-9ed8-e70945b70b4d	nome trovato in COL
-152926	Saxifraga grisebachii 'Wisley Var.'	Saxifraga grisebachii	synonym	Wisley Var.			saxifraga-grisebachii-wisley-var	7381c39f-2561-4bfb-9dad-b8c6738b9507	nome trovato in COL
 170243	Clematis potaninii 'Summer Snow'	Clematis potaninii	accepted	Summer Snow			clematis-potaninii-summer-snow	8e8c7bbf-5f68-49a1-9efc-2f1f976c9bb9	nome trovato in COL
 178360	Sisyrinchium depauperatum 'Devon Skies'	Sisyrinchium depauperatum	synonym	Devon Skies			sisyrinchium-depauperatum-devon-skies	10587b8a-df1d-4494-a7c2-aec6e233e87f	nome trovato in COL
 180008	Lobelia speciosa 'Fan Deep Scarlet'	Lobelia × speciosa	accepted	Fan Deep Scarlet			lobelia-speciosa-fan-deep-scarlet	ff3511d9-f11e-499d-903a-606861d9a13a	nome trovato in COL
 181330	Chaenomeles superba 'Madame Butterfly'	Chaenomeles × superba	accepted	Madame Butterfly			chaenomeles-superba-madame-butterfly	a85bbddd-b011-4346-a5f0-5ce209928107	nome trovato in COL
 182433	Lobelia speciosa 'Fan Red'	Lobelia × speciosa	accepted	Fan Red			lobelia-speciosa-fan-red	ff3511d9-f11e-499d-903a-606861d9a13a	nome trovato in COL
 182434	Lobelia speciosa 'Fan Scarlet'	Lobelia × speciosa	accepted	Fan Scarlet			lobelia-speciosa-fan-scarlet	ff3511d9-f11e-499d-903a-606861d9a13a	nome trovato in COL
-184359	Helipterum 'Pierrot'	Helipterum	synonym	Pierrot			helipterum-pierrot	ce29b4cc-7d30-4d42-b5fa-5a4136ffcb62	nome trovato in COL
 184507	Rheum × hybridum 'Sutton's Seedless'	Rheum hybridum	accepted	Sutton's Seedless			rheum-hybridum-sutton-s-seedless	67540059-6ea7-4c96-8ef0-84210e91f4b7	nome trovato in COL
-190294	Spilanthes 'Peek-a-boo'	Spilanthes	accepted	Peek-a-boo			spilanthes-peek-a-boo	3901439c-d58c-44d0-a893-168a9f39cd47	nome trovato in COL
-195760	Brugmansia versicolor 'Versicolor Grand Marnier'	Brugmansia versicolor	accepted	Versicolor Grand Marnier			brugmansia-versicolor-versicolor-grand-marnier	6adb9e6b-16a0-45f8-a56d-02804e6cc35b	nome trovato in COL
 196452	Photinia × fraseri 'Super Hedger'	Photinia fraseri	accepted	Super Hedger			photinia-fraseri-super-hedger	dd16c939-efa1-4b0b-9900-9a3f1b88e29d	nome trovato in COL
 202621	Geranium × magnificum 'Sabani Blue'	Geranium magnificum	accepted	Sabani Blue			geranium-magnificum-sabani-blue	76af0fd0-b86d-47e4-b1c2-015609cc816f	nome trovato in COL
 205681	Deutzia × hybrida 'Pink Pom-pom'	Deutzia hybrida	accepted	Pink Pom-pom			deutzia-hybrida-pink-pom-pom	4d6c1c08-6ae8-4753-ac94-0fbea52c2a64	nome trovato in COL
 206819	Rheum × hybridum 'Strawberry Surprise'	Rheum hybridum	accepted	Strawberry Surprise			rheum-hybridum-strawberry-surprise	67540059-6ea7-4c96-8ef0-84210e91f4b7	nome trovato in COL
-210716	Stachys minor 'Saharan Pink'	Stachys minor	accepted	Saharan Pink			stachys-minor-saharan-pink	8995c2d1-c596-4327-b20e-633fef033c4b	nome trovato in COL
 223965	Ilex × meserveae 'Blue Angel'	Ilex meserveae	accepted	Blue Angel			ilex-meserveae-blue-angel	d0c9c0d2-d9af-4127-8991-1ad8c8554ac9	nome trovato in COL
 223966	Ilex × meserveae 'Blue Prince'	Ilex meserveae	accepted	Blue Prince			ilex-meserveae-blue-prince	d0c9c0d2-d9af-4127-8991-1ad8c8554ac9	nome trovato in COL
 223967	Ilex × meserveae 'Blue Princess'	Ilex meserveae	accepted	Blue Princess			ilex-meserveae-blue-princess	d0c9c0d2-d9af-4127-8991-1ad8c8554ac9	nome trovato in COL
 224242	Meconopsis × sheldonii 'Crewson Hybrid'	Meconopsis × sheldonii	accepted	Crewson Hybrid			meconopsis-sheldonii-crewson-hybrid	90ea633c-14c3-4ce5-8831-c5921eb00ec4	nome trovato in COL
-224245	Mentha cordifolia 'Raripila'	Mentha × cordifolia	synonym	Raripila			mentha-cordifolia-raripila	bec67f72-a4c1-4a2b-ad96-4c8cf2a47472	nome trovato in COL
 224511	Philadelphus × lemoinei 'Manteau d'Hermine'	Philadelphus × lemoinei	accepted	Manteau d'Hermine			philadelphus-lemoinei-manteau-d-hermine	bbdccead-0b3b-4930-b9a9-55c11a2fd51e	nome trovato in COL
 224643	Potentilla dahurica 'Veitchii'	Potentilla dahurica	synonym	Veitchii			potentilla-dahurica-veitchii	9e90de66-25be-478e-8de7-a9d7ba1966c0	nome trovato in COL
-225264	Rosa × borboniana 'Mme Isaac Pereire'	Rosa borboniana	accepted	Mme Isaac Pereire			rosa-borboniana-mme-isaac-pereire	6e5a0e3c-b27a-4f34-9829-8bc2ba127158	nome trovato in COL
-226325	Crassula falcata 'Rochea'	Crassula falcata	synonym	Rochea			crassula-falcata-rochea	8dbdeaf6-6503-4bce-88e4-736b34149bb4	nome trovato in COL
 235081	Oxalis regnellii 'Brazilian Butterfly'	Oxalis regnellii	synonym	Brazilian Butterfly			oxalis-regnellii-brazilian-butterfly	5cb3764e-648f-4702-a15e-c5899b11f85c	nome trovato in COL
-238070	Betula albosinensis 'Sept Kansu'	Betula albosinensis	synonym	Sept Kansu			betula-albosinensis-sept-kansu	e7044858-011e-4161-b192-1bfb8c58a287	nome trovato in COL
-238969	Helianthemum alpestre 'Oelandicum'	Helianthemum alpestre	accepted	Oelandicum			helianthemum-alpestre-oelandicum	4b097e2a-ec83-4b86-b81d-840bd3ad8092	aggancio deciso
 241521	Sisyrinchium bermudiana 'Biscutella'	Sisyrinchium bermudiana	accepted	Biscutella			sisyrinchium-bermudiana-biscutella	413ed707-5ce9-4b81-b438-38e45a3cf49a	nome trovato in COL
 242408	Corydalis quantmeyeriana 'Chocolate Star'	Corydalis quantmeyeriana	accepted	Chocolate Star			corydalis-quantmeyeriana-chocolate-star	e281f7e4-eb88-4290-968a-26d91a7700c8	nome trovato in COL
 243731	Thymus citriodorus 'Vila Nova'	Thymus × citriodorus	accepted	Vila Nova			thymus-citriodorus-vila-nova	3c85ee24-79c8-4553-ae34-9e8db65bbd4e	nome trovato in COL
 248000	Geranium × monacense 'Anglicum'	Geranium monacense	accepted	Anglicum			geranium-monacense-anglicum	b50d79bb-f05b-4c70-ac93-bd96a4e0cd77	nome trovato in COL
-253703	Forsythia koreana 'Kumson'	Forsythia koreana	accepted	Kumson			forsythia-koreana-kumson	2fc96e62-99f7-4cad-b91a-7750790f3f0d	nome trovato in COL
 256314	Verbena hybrida 'Veralena Lavender'	Verbena × hybrida	synonym	Veralena Lavender			verbena-hybrida-veralena-lavender	7dd84ae8-e467-4619-bc7c-40be720e2320	nome trovato in COL
-258312	Begonia tuberhybrida 'Non-stop'	Begonia × tuberhybrida	accepted	Non-stop			begonia-tuberhybrida-non-stop	abb0113f-75d1-4a25-a535-cdd4de81fcc6	nome trovato in COL
 264520	×Fatshedera lizei 'Aurea Maculata'	Fatshedera lizei	accepted	Aurea Maculata			fatshedera-lizei-aurea-maculata	7349f35e-89f1-4915-bac8-bc265b440ebf	nome trovato in COL
-270344	×Solidaster 'Lemore'	Solidaster	accepted	Lemore			solidaster-lemore	dbb13f5c-842d-4e47-aac1-dea9e229183a	nome trovato in COL
 270940	Cistus × corbariensis 'Rospico'	Cistus × corbariensis	accepted	Rospico			cistus-corbariensis-rospico	0569b733-7aee-48f0-a2f4-1d7868b993a1	nome trovato in COL
 274713	Geranium biuncinatum 'Bob's Blunder'	Geranium biuncinatum	accepted	Bob's Blunder			geranium-biuncinatum-bob-s-blunder	b41e42c9-fe9e-47a7-bbbe-7a791fde656e	nome trovato in COL
-275773	×Colmanara 'Massai Splash'	× Colmanara	synonym	Massai Splash			colmanara-massai-splash	c1cf5995-13c7-47d2-873b-7ef8f27ec02f	nome trovato in COL
-275774	×Colmanara 'Massai Red'	× Colmanara	synonym	Massai Red			colmanara-massai-red	c1cf5995-13c7-47d2-873b-7ef8f27ec02f	nome trovato in COL
-279733	Dodecatheon tetrandrum 'Red Light'	Dodecatheon jeffreyanum	accepted	Red Light			dodecatheon-jeffreyanum-red-light	65a7560e-0b94-48c0-88e9-64b9a31904dc	aggancio deciso
 280622	×Chamaelobivia 'Lincoln Charm'	Chamaelobivia	synonym	Lincoln Charm			chamaelobivia-lincoln-charm	a6dec0ff-8cba-4590-9e0e-f02304306967	nome trovato in COL
 287164	Ilex × meserveae 'Heckenfee'	Ilex meserveae	accepted	Heckenfee			ilex-meserveae-heckenfee	d0c9c0d2-d9af-4127-8991-1ad8c8554ac9	nome trovato in COL
 301544	×Cuprocyparis leylandii 'Galway Gold'	Cuprocyparis leylandii	synonym	Galway Gold			cuprocyparis-leylandii-galway-gold	b08b6f7f-c750-445b-883d-7a46bddf9f2c	nome trovato in COL
 301545	×Cuprocyparis leylandii 'Variegata'	Cuprocyparis leylandii	synonym	Variegata			cuprocyparis-leylandii-variegata	b08b6f7f-c750-445b-883d-7a46bddf9f2c	nome trovato in COL
 317528	Rheum × hybridum 'Sutton's Seedling'	Rheum hybridum	accepted	Sutton's Seedling			rheum-hybridum-sutton-s-seedling	67540059-6ea7-4c96-8ef0-84210e91f4b7	nome trovato in COL
 322914	Syringa × persica 'Laciniata'	Syringa persica	accepted	Laciniata			syringa-persica-laciniata	eca0eb40-fd13-4585-b15a-534b16b6de60	nome trovato in COL
-329669	Hedera canariensis 'Azorica'	Hedera canariensis	accepted	Azorica			hedera-canariensis-azorica	2dfe6b08-9cc9-42e9-ad0a-5954944af25a	nome trovato in COL
-329794	×Stranvinia 'Redstart'	Stranvinia	synonym	Redstart			stranvinia-redstart	abab676e-f3d4-4cb4-a5a3-bc1e081d4b36	nome trovato in COL
 329865	Juniperus × pfitzeriana 'Monlep'	Juniperus pfitzeriana	accepted	Monlep			juniperus-pfitzeriana-monlep	2946bea1-f3de-496c-96d3-3b0aa0611875	nome trovato in COL
 336819	Oenothera berlandieri 'Twilight'	Oenothera berlandieri	synonym	Twilight			oenothera-berlandieri-twilight	78deb047-9f11-4631-a97f-a30fa347212e	nome trovato in COL
 344844	Thymus citriodorus 'Lemon'	Thymus × citriodorus	accepted	Lemon			thymus-citriodorus-lemon	3c85ee24-79c8-4553-ae34-9e8db65bbd4e	nome trovato in COL
-353733	×Wilsonara 'Bardot'	× Wilsonara	accepted	Bardot			wilsonara-bardot	e86f7cb1-c102-41af-97a1-b369527ec8bb	nome trovato in COL
 362204	Hedera canariensis 'Canary Cream'	Hedera canariensis	accepted	Canary Cream			hedera-canariensis-canary-cream	2dfe6b08-9cc9-42e9-ad0a-5954944af25a	nome trovato in COL
-368048	×Colmanara 'Black Pearl'	× Colmanara	synonym	Black Pearl			colmanara-black-pearl	c1cf5995-13c7-47d2-873b-7ef8f27ec02f	nome trovato in COL
-368049	×Colmanara 'Painter Tropic Jungle'	× Colmanara	synonym	Painter Tropic Jungle			colmanara-painter-tropic-jungle	c1cf5995-13c7-47d2-873b-7ef8f27ec02f	nome trovato in COL
-368858	Dolichos 'Lablab'	Lablab purpureus	accepted	Lablab			lablab-purpureus-lablab	ed1b6ecc-aa7c-4d1a-a039-4d8eab6a9f6c	aggancio deciso
 374614	Digitalis cariensis 'Trojana'	Digitalis cariensis	accepted	Trojana			digitalis-cariensis-trojana	0cddb2a0-2fcf-447c-8378-533efdcb6e60	nome trovato in COL
-378933	Cineraria 'Silver Dust'	Cineraria	accepted	Silver Dust			cineraria-silver-dust	05525008-27ca-4cdb-9d8d-9af3bbc09ba2	nome trovato in COL
 378956	×Petchoa 'Sakpxc021'	Petchoa	accepted	Sakpxc021			petchoa-sakpxc021	c7d35345-9251-468b-98d2-b9deae33f2cf	nome trovato in COL
 505069	Photinia × fraseri 'Mandarino'	Photinia fraseri	accepted	Mandarino			photinia-fraseri-mandarino	dd16c939-efa1-4b0b-9900-9a3f1b88e29d	nome trovato in COL
 506746	×Gasworthiopsis 'Amihaw1811'	Gasworthiopsis	accepted	Amihaw1811			gasworthiopsis-amihaw1811	fa9ddd1e-f47d-4e5f-ba43-b875f175636f	nome trovato in COL
@@ -126,16 +85,13 @@ rhs_id	titolo	taxon	stato	epiteto	gruppo	commerciale	slug	taxon_id	origine
 516643	Crataegus × media 'Rosea Superba'	Crataegus media	accepted	Rosea Superba			crataegus-media-rosea-superba	7969b159-fc02-40da-ace2-c7d9c0e701ac	nome trovato in COL
 516644	Crataegus × media 'Rubra Plena'	Crataegus media	accepted	Rubra Plena			crataegus-media-rubra-plena	7969b159-fc02-40da-ace2-c7d9c0e701ac	nome trovato in COL
 516645	Crataegus × media 'Superba'	Crataegus media	accepted	Superba			crataegus-media-superba	7969b159-fc02-40da-ace2-c7d9c0e701ac	nome trovato in COL
-517751	Allium trifoliatum 'Cameleon'	Allium trifoliatum	accepted	Cameleon			allium-trifoliatum-cameleon	b2a049da-be1b-4644-be18-062fc0fd5af0	nome trovato in COL
 522256	×Cuprocyparis leylandii 'Pyramidalis'	Cuprocyparis leylandii	synonym	Pyramidalis			cuprocyparis-leylandii-pyramidalis	b08b6f7f-c750-445b-883d-7a46bddf9f2c	nome trovato in COL
 522294	×Pachyveria 'Hanabijin'	Pachyveria	accepted	Hanabijin			pachyveria-hanabijin	36ae6ca8-e949-4ad7-b026-700d47ba0d48	nome trovato in COL
 522469	×Pachyveria 'Kobayashi'	Pachyveria	accepted	Kobayashi			pachyveria-kobayashi	36ae6ca8-e949-4ad7-b026-700d47ba0d48	nome trovato in COL
 522482	×Pachyveria 'Exotica'	Pachyveria	accepted	Exotica			pachyveria-exotica	36ae6ca8-e949-4ad7-b026-700d47ba0d48	nome trovato in COL
 522738	×Pachyveria 'Shimono-Ashita'	Pachyveria	accepted	Shimono-Ashita			pachyveria-shimono-ashita	36ae6ca8-e949-4ad7-b026-700d47ba0d48	nome trovato in COL
-534269	Gibasis geniculata 'Purple Plush'	Gibasis geniculata	accepted	Purple Plush			gibasis-geniculata-purple-plush	5ab18595-4e10-4ec6-8de0-6713764dd6b9	nome trovato in COL
 538946	×Chamaelobivia 'Lincoln Lemon Sorbet'	Chamaelobivia	synonym	Lincoln Lemon Sorbet			chamaelobivia-lincoln-lemon-sorbet	a6dec0ff-8cba-4590-9e0e-f02304306967	nome trovato in COL
 540338	Pennisetum advena [Tiny Tails] ('Tus022')	Pennisetum × advena	synonym	Tus022		Tiny Tails	pennisetum-advena-tus022	78c41499-5f52-4e35-9e6b-ec90f9e5e5be	nome trovato in COL
 540886	× Cremnosedum 'Crocodile'	Cremnosedum	accepted	Crocodile			cremnosedum-crocodile	a1ea5c37-280d-49ba-add8-feab22af5cf3	nome trovato in COL
 542542	Pseudopanax discolor 'Rangatira'	Pseudopanax discolor	accepted	Rangatira			pseudopanax-discolor-rangatira	2ad44f5a-0637-4af6-a0b9-8811ec293ac9	nome trovato in COL
 543525	Jamesbrittenia 'Jammin' Coral'	Jamesbrittenia	accepted	Jammin' Coral			jamesbrittenia-jammin-coral	f93a224e-ea01-4f6d-9c04-4270307972d7	nome trovato in COL
-544153	Goeppertia gandersii 'Velvet Glory'	Goeppertia gandersii	accepted	Velvet Glory			goeppertia-gandersii-velvet-glory	de08177d-ad2d-4c3c-bc16-937cc3887a63	nome trovato in COL
