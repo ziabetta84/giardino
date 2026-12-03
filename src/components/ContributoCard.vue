@@ -1,26 +1,31 @@
 <template>
   <!-- Biglietto di Zorba per il contributo volontario (Ko-fi). Usato come
        card in AccountView e, con `invito`, come passo subito dopo la
-       registrazione, prima della schermata «Controlla la posta». -->
-  <section class="contributo" :class="{ 'contributo--invito': invito }" :aria-labelledby="idTitolo">
+       registrazione, prima della schermata «Controlla la posta», e (con `nelFilo`)
+       una volta sola sotto la prima risposta di Zorba. -->
+  <section class="contributo" :class="{ 'contributo--invito': invito, 'contributo--filo': nelFilo }" :aria-labelledby="idTitolo">
     <div class="contributo__hd">
       <!-- Nell'invito Zorba c'è già, grande, sopra il titolo della pagina. -->
-      <ZorbaLogo v-if="!invito" mini />
-      <h2 :id="idTitolo" class="contributo__titolo">Sostieni il lavoro di Zorba in giardino</h2>
+      <ZorbaLogo v-if="!invito || nelFilo" mini />
+      <h2 :id="idTitolo" class="contributo__titolo">{{ titolo }}</h2>
     </div>
     <p class="contributo__testo">
-      Con un piccolo contributo aiuti Zorba a fare il suo lavoro
-      sempre meglio, un aggiornamento alla volta.
+      <slot>
+        Con un piccolo contributo aiuti Zorba a fare il suo lavoro
+        sempre meglio, un aggiornamento alla volta.
+      </slot>
     </p>
-    <a :href="linkContributo" target="_blank" rel="noopener noreferrer" class="contributo__btn"
-      aria-label="Dona un ciuffo d'erba gatta: contributo su Ko-fi (si apre in una nuova scheda)"
-      @click="emit('scelta', 'dona')">
-      <Icon name="erba-gatta" class="contributo__icona" />
-      Dona un ciuffo d'erba gatta
-    </a>
-    <button v-if="invito" type="button" class="contributo__no" @click="emit('scelta', 'non_ora')">
-      {{ testoNo }}
-    </button>
+    <div class="contributo__azioni">
+      <a :href="linkContributo" target="_blank" rel="noopener noreferrer" class="contributo__btn"
+        aria-label="Dona un ciuffo d'erba gatta: contributo su Ko-fi (si apre in una nuova scheda)"
+        @click="emit('scelta', 'dona')">
+        <Icon name="erba-gatta" class="contributo__icona" />
+        Dona un ciuffo d'erba gatta
+      </a>
+      <button v-if="invito" type="button" class="contributo__no" @click="emit('scelta', 'non_ora')">
+        {{ testoNo }}
+      </button>
+    </div>
     <p class="contributo__nota">
       <span>Su Ko-fi, con carta o PayPal: scegli tu quanto donare.</span>
       <span>Non è un abbonamento, solo un gesto gentile.</span>
@@ -37,9 +42,12 @@ import { linkContributo } from '@/composables/useContributo'
 const props = defineProps({
   invito: { type: Boolean, default: false },
   testoNo: { type: String, default: 'Non ora' },
+  titolo: { type: String, default: 'Sostieni il lavoro di Zorba in giardino' },
+  // Sotto una risposta di Zorba: c'è il logo piccolo, come nella card di Account
+  nelFilo: { type: Boolean, default: false },
 })
 const emit = defineEmits(['scelta'])
-const idTitolo = props.invito ? 'contributo-titolo-invito' : 'contributo-titolo'
+const idTitolo = props.nelFilo ? 'contributo-titolo-filo' : props.invito ? 'contributo-titolo-invito' : 'contributo-titolo'
 </script>
 
 <style scoped>
@@ -79,6 +87,21 @@ const idTitolo = props.invito ? 'contributo-titolo-invito' : 'contributo-titolo'
 .contributo__btn:active { transform: scale(0.97); }
 .contributo__btn:focus-visible, .contributo__no:focus-visible { outline: none; border-color: var(--gold); box-shadow: 0 0 0 3px rgba(224,184,74,0.25); }
 .contributo__icona { width: 24px; height: 24px; flex: none; }
+/* Sotto una risposta di Zorba: un biglietto della misura delle bolle, con il proprio
+   respiro (il contenitore della conversazione non dà padding), i due pulsanti affiancati
+   con lo stesso peso e le note a sinistra, come il resto del filo. */
+.contributo--filo { padding: 16px 18px 14px; max-width: 620px; border-radius: 16px; }
+.contributo--filo::before { display: block; }
+.contributo--filo :deep(.zorba-mini) { width: 28px; height: 28px; }
+.contributo--filo .contributo__hd { margin-bottom: 6px; }
+.contributo--filo .contributo__titolo { font-size: 17px; }
+.contributo--filo .contributo__testo { font-size: 13.5px; line-height: 1.6; margin: 0; }
+.contributo--filo .contributo__azioni { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.contributo--filo .contributo__btn,
+.contributo--filo .contributo__no { flex: 1 1 200px; width: auto; margin-top: 0; }
+.contributo--filo .contributo__nota { text-align: left; margin-top: 10px; }
+.contributo--filo .contributo__nota span { display: inline; }
+.contributo--filo .contributo__nota span + span::before { content: ' '; }
 /* «Non ora»: stesso peso visivo del sì, per non spingere la scelta. */
 .contributo__no {
   display: block; width: 100%; min-height: 44px; margin-top: 8px; padding: 10px 18px;

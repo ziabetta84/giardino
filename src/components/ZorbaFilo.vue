@@ -25,6 +25,13 @@
       </div>
     </div>
 
+    <!-- Invito al contributo: una volta sola, sotto la prima risposta completata. Le risposte sono le stesse
+         per chi dona e per chi no. Se si può rispondere il biglietto si appoggia sopra il riquadro di risposta
+         (scelta di Roberta del 03/12/2026) e lo libera con una delle due scelte; altrimenti resta nel filo. -->
+    <ContributoCard v-if="mostraDono && !puoRispondereOra" v-bind="propsDono" class="card zf__dono" @scelta="(s) => emit('dono', s)">
+      {{ TESTO_DONO }}
+    </ContributoCard>
+
     <RouterLink v-if="progetto" :to="`/progetti/${progetto.id}`" class="zf__progetto card">
       <Icon name="lampadina" /> <span>{{ progetto.titolo }}</span> <b>Apri il progetto →</b>
     </RouterLink>
@@ -36,13 +43,20 @@
     <!-- Il riquadro non sparisce mai in silenzio: se ora non si può rispondere, al suo posto c'è il perché -->
     <ZorbaAvviso v-else-if="aperta && blocco" :motivo="blocco" :ripartenza="ripartenza" con-storico @storico="emit('storico')" />
     <div v-else-if="puoRispondere" class="zf__risposta">
-      <div class="reqbox">
-        <textarea v-model="testo" rows="2" placeholder="Rispondi a Zorba…" maxlength="4000" aria-label="Risposta per Zorba"
-          @keydown.enter.meta.prevent="invia" @keydown.enter.ctrl.prevent="invia"></textarea>
-        <p v-if="erroreFoto" class="zf__errore">{{ erroreFoto }}</p>
-        <div class="reqbar zf__bar">
-          <ZorbaFotoScelta v-model:foto="foto" compatta @errore="(m) => erroreFoto = m" />
-          <button type="button" class="reqsend" :disabled="!testo.trim() && !foto" @click="invia">Invia</button>
+      <div class="zf__risposta-area" :class="{ 'zf__risposta-area--coperta': mostraDono || donoInUscita, 'zf__risposta-area--attesa': mostraDono }">
+        <Transition name="zf-dono" appear @leave="donoInUscita = true" @after-leave="donoInUscita = false">
+          <ContributoCard v-if="mostraDono" v-bind="propsDono" class="card zf__dono zf__dono--sopra" @scelta="(s) => emit('dono', s)">
+            {{ TESTO_DONO }}
+          </ContributoCard>
+        </Transition>
+        <div class="reqbox" :inert="mostraDono || undefined">
+          <textarea v-model="testo" rows="2" placeholder="Rispondi a Zorba…" maxlength="4000" aria-label="Risposta per Zorba"
+            @keydown.enter.meta.prevent="invia" @keydown.enter.ctrl.prevent="invia"></textarea>
+          <p v-if="erroreFoto" class="zf__errore">{{ erroreFoto }}</p>
+          <div class="reqbar zf__bar">
+            <ZorbaFotoScelta v-model:foto="foto" compatta @errore="(m) => erroreFoto = m" />
+            <button type="button" class="reqsend" :disabled="!testo.trim() && !foto" @click="invia">Invia</button>
+          </div>
         </div>
       </div>
       <p class="zf__rimaste">Puoi rispondere ancora {{ rimasteRepliche }} {{ rimasteRepliche === 1 ? 'volta' : 'volte' }} in questa conversazione.{{ consumo ? ` ${consumo}` : '' }}</p>
@@ -57,6 +71,7 @@ import ZorbaPensa from '@/components/ZorbaPensa.vue'
 import ZorbaLogo from '@/components/ZorbaLogo.vue'
 import ZorbaPollici from '@/components/ZorbaPollici.vue'
 import ZorbaAvviso from '@/components/ZorbaAvviso.vue'
+import ContributoCard from '@/components/ContributoCard.vue'
 import ZorbaFotoScelta from '@/components/ZorbaFotoScelta.vue'
 import { pezziGrassetto } from '@/utils/grassetto'
 
@@ -73,8 +88,10 @@ const props = defineProps({
   consumo: { type: String, default: null },
   // La curatrice vede «Approva / Correggi» sotto le risposte
   curatore: { type: Boolean, default: false },
+  // Mostra l'invito al contributo sotto l'ultima risposta (deciso da AgenteView: una volta per utente)
+  invitoDono: { type: Boolean, default: false },
 })
-const emit = defineEmits(['rispondi', 'riprova', 'vota', 'nuova', 'storico'])
+const emit = defineEmits(['rispondi', 'riprova', 'vota', 'nuova', 'storico', 'dono'])
 const ETICHETTE_SEGN = { in_attesa: 'In attesa del curatore', accolta: 'Accolta', non_accolta: 'Non accolta' }
 const CLASSI_SEGN = { in_attesa: 'badge-gold', accolta: 'badge-ok', non_accolta: 'badge-warn' }
 
@@ -90,6 +107,14 @@ const ultimaZorba = computed(() => props.messaggi.filter(m => m.ruolo === 'zorba
 const aperta = computed(() => !props.filo.importato && !props.inCorso && rimasteRepliche.value > 0
   && ultimaZorba.value?.esito === 'completata')
 const puoRispondere = computed(() => aperta.value && !props.blocco)
+// Il riquadro di risposta è davvero mostrato (il filo chiuso ha la precedenza nel template)
+const puoRispondereOra = computed(() => props.filo.stato !== 'chiuso' && puoRispondere.value)
+const mostraDono = computed(() => props.invitoDono && !props.inCorso && ultimaZorba.value?.esito === 'completata')
+// Durante l'uscita il biglietto resta sopra il riquadro, che non salta
+const donoInUscita = ref(false)
+const propsDono = { invito: true, nelFilo: true, titolo: 'Ti è stato utile?', testoNo: 'Continua senza donare' }
+const TESTO_DONO = 'Zorba è in beta e cresce un aggiornamento alla volta. Se ti va, con un piccolo contributo '
+  + 'aiuti a tenerlo in giardino: le risposte sono le stesse, che tu doni o no.'
 
 // Mentre Zorba scrive la risposta resta in vista (sul telefono finirebbe sotto il bordo), finché chi legge non
 // scorre per conto suo: da lì in poi la pagina resta dove l'ha messa.
@@ -139,6 +164,24 @@ defineExpose({ svuota })
 .zf__foto { max-width: 200px; border-radius: 12px; display: block; margin-bottom: 6px; }
 .zf__errore { font: 400 12.5px/1.5 var(--font-sans); color: var(--rose-dark); margin: 0 0 6px; }
 .zf__riprova { min-height: 32px; padding: 4px 12px; font-size: 12px; }
+.zf__dono { margin: 4px 0 14px; }
+/* Biglietto appoggiato sopra il riquadro di risposta: stessa cella della griglia, sopra per z-index; il
+   riquadro sotto è inerte finché non si sceglie, e la cella prende l'altezza del più alto dei due. */
+.zf__risposta-area { position: relative; }
+.zf__risposta-area--coperta { display: grid; }
+.zf__risposta-area--coperta > * { grid-area: 1 / 1; align-self: end; }
+.zf__risposta-area--attesa .reqbox { opacity: .45; filter: blur(1.5px); }
+.zf__dono--sopra { position: relative; z-index: 2; margin: 0; max-width: none;
+  box-shadow: 0 10px 32px rgba(42,34,24,0.14), 0 2px 8px rgba(42,34,24,0.06); }
+.reqbox { transition: opacity var(--motion-quick) var(--ease-standard), filter var(--motion-quick) var(--ease-standard); }
+.zf-dono-enter-active { transition: opacity 320ms cubic-bezier(.16,1,.3,1), transform 420ms cubic-bezier(.16,1,.3,1); }
+.zf-dono-leave-active { transition: opacity 180ms ease-in, transform 180ms ease-in; }
+.zf-dono-enter-from { opacity: 0; transform: translateY(14px); }
+.zf-dono-leave-to { opacity: 0; transform: translateY(8px); }
+@media (prefers-reduced-motion: reduce) {
+  .zf-dono-enter-active, .zf-dono-leave-active { transition: opacity 150ms linear; }
+  .zf-dono-enter-from, .zf-dono-leave-to { transform: none; }
+}
 .zf__progetto { display: flex; align-items: center; gap: 8px; text-decoration: none; color: var(--ink); }
 .zf__progetto svg { width: 16px; height: 16px; }
 .zf__progetto b { margin-left: auto; color: var(--sage-dark); font-size: 12px; }
