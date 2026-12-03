@@ -3,9 +3,15 @@
     <ZorbaLogo class="zav__logo" />
     <div class="zav__corpo">
       <p class="zav__titolo">Le risposte di prova sono finite</p>
-      <p>Con l'abbonamento Zorba ti risponde fino a 30 volte al mese: identifica, diagnostica, consiglia e pianifica guardando le tue piante, le cure registrate e il meteo di casa tua.</p>
-      <p>Per attivarlo chiedi a chi gestisce l'app. Le risposte che hai già ricevuto restano nello storico.</p>
-      <button v-if="conStorico" type="button" class="btn btn-ghost zav__azione" @click="emit('storico')">Rileggi le risposte</button>
+      <p>Durante la beta ognuno ha tre risposte di prova, e le tue le hai usate. Le risposte che hai già ricevuto restano nello storico.</p>
+      <p v-if="linkContributo">Se Zorba ti è stato utile puoi sostenerne il lavoro con un contributo libero su Ko-fi. È un gesto gentile, non un acquisto: non sblocca altre risposte.</p>
+      <div class="zav__azioni">
+        <a v-if="linkContributo" :href="linkContributo" target="_blank" rel="noopener noreferrer" class="btn btn-ghost zav__azione"
+          aria-label="Dona un ciuffo d'erba gatta: contributo su Ko-fi (si apre in una nuova scheda)">
+          <Icon name="erba-gatta" class="zav__icona" /> Dona un ciuffo d'erba gatta
+        </a>
+        <button v-if="conStorico" type="button" class="btn btn-ghost zav__azione" @click="emit('storico')">Rileggi le risposte</button>
+      </div>
     </div>
   </div>
   <div v-else-if="motivo" class="zav" role="status">{{ TESTI[motivo] }}</div>
@@ -14,6 +20,8 @@
 <script setup>
 import { computed } from 'vue'
 import ZorbaLogo from '@/components/ZorbaLogo.vue'
+import Icon from '@/components/Icon.vue'
+import { linkContributo } from '@/composables/useContributo'
 
 // Perché in questo momento non si può scrivere a Zorba: lo stesso avviso nella richiesta nuova e al posto del
 // riquadro di risposta di una conversazione, così il riquadro non sparisce mai senza una spiegazione.
@@ -40,5 +48,7 @@ const TESTI = computed(() => ({
 .zav__logo { width: 36px; height: 36px; flex: none; }
 .zav__corpo p { margin: 0 0 8px; }
 .zav__titolo { font: 600 16px/1.25 var(--font-display); color: var(--ink); }
-.zav__azione { margin-top: 4px; min-height: 40px; padding: 6px 14px; font-size: 12px; }
+.zav__azioni { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+.zav__azione { min-height: 40px; padding: 6px 14px; font-size: 12px; display: inline-flex; align-items: center; gap: 6px; text-decoration: none; }
+.zav__icona { width: 20px; height: 20px; flex: none; }
 </style>

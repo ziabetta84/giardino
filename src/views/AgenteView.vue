@@ -109,6 +109,7 @@
       <p v-if="filo.voce" class="agente-dettaglio-specie">{{ titoloFilo(filo, store) }}</p>
       <ZorbaFilo ref="filoRef" :filo="filo" :messaggi="messaggi" :in-corso="inCorso" :progetto="progettoDelFilo"
         :blocco="blocco" :ripartenza="ripartenza" :consumo="rigaConsumo" :curatore="!!statoZorba?.curatore"
+        :invito-dono="mostraInvitoDono" @dono="sceltaDono"
         @rispondi="rispondi" @riprova="riprova" @vota="vota" @nuova="tornaANuova" @storico="storicoAperto = true" />
       <div v-if="errore" class="agente-errore"><Icon name="campanella" />{{ errore }}</div>
     </div>
@@ -166,6 +167,8 @@ import ZorbaFilo from '@/components/ZorbaFilo.vue'
 import ZorbaAvviso from '@/components/ZorbaAvviso.vue'
 import ZorbaFotoScelta from '@/components/ZorbaFotoScelta.vue'
 import { infoTipo, titoloFilo, formatData } from '@/composables/useRichiesteAgente'
+import { useAuth } from '@/composables/useAuth'
+import { linkContributo } from '@/composables/useContributo'
 
 const store = useDatiStore()
 const route = useRoute()
@@ -248,6 +251,22 @@ const blocco = computed(() => {
   return null
 })
 const bloccato = computed(() => blocco.value !== null)
+
+// Invito al contributo sotto la prima risposta di Zorba: una volta sola per utente (dopo «Dona» o «Continua
+// senza donare» non torna), mai al curatore. Quando finiscono le risposte di prova l'invito è in ZorbaAvviso.
+// La chiave contiene l'id dell'utente: la toglie anche l'eliminazione dell'account.
+const { utente } = useAuth()
+const chiaveDono = computed(() => utente.value ? `zorba-invito-dono-${utente.value.id}` : null)
+const invitoVisto = ref(false)
+watch(chiaveDono, (k) => {
+  try { invitoVisto.value = !k || localStorage.getItem(k) === '1' } catch { invitoVisto.value = false }
+}, { immediate: true })
+const mostraInvitoDono = computed(() => !!linkContributo && !!statoZorba.value && !statoZorba.value.curatore
+  && !invitoVisto.value && blocco.value !== 'prova')
+function sceltaDono() {
+  invitoVisto.value = true
+  try { if (chiaveDono.value) localStorage.setItem(chiaveDono.value, '1') } catch { /* resta nascosto in questa visita */ }
+}
 // Nel filo: ogni risposta di Zorba consuma la stessa quota della richiesta nuova, va detto prima di rispondere
 const rigaConsumo = computed(() => {
   const s = statoZorba.value

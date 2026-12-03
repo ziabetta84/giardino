@@ -25,6 +25,14 @@
       </div>
     </div>
 
+    <!-- Invito al contributo: una volta sola, sotto la prima risposta completata. Le risposte sono le stesse
+         per chi dona e per chi no. -->
+    <ContributoCard v-if="invitoDono && !inCorso && ultimaZorba?.esito === 'completata'" class="card zf__dono"
+      invito nel-filo titolo="Ti è stato utile?" testo-no="Continua senza donare" @scelta="(s) => emit('dono', s)">
+      Zorba è in beta e cresce un aggiornamento alla volta. Se ti va, con un piccolo contributo
+      aiuti a tenerlo in giardino: le risposte sono le stesse, che tu doni o no.
+    </ContributoCard>
+
     <RouterLink v-if="progetto" :to="`/progetti/${progetto.id}`" class="zf__progetto card">
       <Icon name="lampadina" /> <span>{{ progetto.titolo }}</span> <b>Apri il progetto →</b>
     </RouterLink>
@@ -57,6 +65,7 @@ import ZorbaPensa from '@/components/ZorbaPensa.vue'
 import ZorbaLogo from '@/components/ZorbaLogo.vue'
 import ZorbaPollici from '@/components/ZorbaPollici.vue'
 import ZorbaAvviso from '@/components/ZorbaAvviso.vue'
+import ContributoCard from '@/components/ContributoCard.vue'
 import ZorbaFotoScelta from '@/components/ZorbaFotoScelta.vue'
 import { pezziGrassetto } from '@/utils/grassetto'
 
@@ -73,8 +82,10 @@ const props = defineProps({
   consumo: { type: String, default: null },
   // La curatrice vede «Approva / Correggi» sotto le risposte
   curatore: { type: Boolean, default: false },
+  // Mostra l'invito al contributo sotto l'ultima risposta (deciso da AgenteView: una volta per utente)
+  invitoDono: { type: Boolean, default: false },
 })
-const emit = defineEmits(['rispondi', 'riprova', 'vota', 'nuova', 'storico'])
+const emit = defineEmits(['rispondi', 'riprova', 'vota', 'nuova', 'storico', 'dono'])
 const ETICHETTE_SEGN = { in_attesa: 'In attesa del curatore', accolta: 'Accolta', non_accolta: 'Non accolta' }
 const CLASSI_SEGN = { in_attesa: 'badge-gold', accolta: 'badge-ok', non_accolta: 'badge-warn' }
 
@@ -139,6 +150,7 @@ defineExpose({ svuota })
 .zf__foto { max-width: 200px; border-radius: 12px; display: block; margin-bottom: 6px; }
 .zf__errore { font: 400 12.5px/1.5 var(--font-sans); color: var(--rose-dark); margin: 0 0 6px; }
 .zf__riprova { min-height: 32px; padding: 4px 12px; font-size: 12px; }
+.zf__dono { margin: 4px 0 14px; }
 .zf__progetto { display: flex; align-items: center; gap: 8px; text-decoration: none; color: var(--ink); }
 .zf__progetto svg { width: 16px; height: 16px; }
 .zf__progetto b { margin-left: auto; color: var(--sage-dark); font-size: 12px; }

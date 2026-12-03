@@ -1,16 +1,19 @@
 <template>
   <!-- Biglietto di Zorba per il contributo volontario (Ko-fi). Usato come
        card in AccountView e, con `invito`, come passo subito dopo la
-       registrazione, prima della schermata «Controlla la posta». -->
+       registrazione, prima della schermata «Controlla la posta», e (con `nelFilo`)
+       una volta sola sotto la prima risposta di Zorba. -->
   <section class="contributo" :class="{ 'contributo--invito': invito }" :aria-labelledby="idTitolo">
     <div class="contributo__hd">
       <!-- Nell'invito Zorba c'è già, grande, sopra il titolo della pagina. -->
-      <ZorbaLogo v-if="!invito" mini />
-      <h2 :id="idTitolo" class="contributo__titolo">Sostieni il lavoro di Zorba in giardino</h2>
+      <ZorbaLogo v-if="!invito || nelFilo" mini />
+      <h2 :id="idTitolo" class="contributo__titolo">{{ titolo }}</h2>
     </div>
     <p class="contributo__testo">
-      Con un piccolo contributo aiuti Zorba a fare il suo lavoro
-      sempre meglio, un aggiornamento alla volta.
+      <slot>
+        Con un piccolo contributo aiuti Zorba a fare il suo lavoro
+        sempre meglio, un aggiornamento alla volta.
+      </slot>
     </p>
     <a :href="linkContributo" target="_blank" rel="noopener noreferrer" class="contributo__btn"
       aria-label="Dona un ciuffo d'erba gatta: contributo su Ko-fi (si apre in una nuova scheda)"
@@ -37,9 +40,12 @@ import { linkContributo } from '@/composables/useContributo'
 const props = defineProps({
   invito: { type: Boolean, default: false },
   testoNo: { type: String, default: 'Non ora' },
+  titolo: { type: String, default: 'Sostieni il lavoro di Zorba in giardino' },
+  // Sotto una risposta di Zorba: c'è il logo piccolo, come nella card di Account
+  nelFilo: { type: Boolean, default: false },
 })
 const emit = defineEmits(['scelta'])
-const idTitolo = props.invito ? 'contributo-titolo-invito' : 'contributo-titolo'
+const idTitolo = props.nelFilo ? 'contributo-titolo-filo' : props.invito ? 'contributo-titolo-invito' : 'contributo-titolo'
 </script>
 
 <style scoped>
