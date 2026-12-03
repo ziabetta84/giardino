@@ -1,0 +1,170 @@
+[
+ {
+  "taxon_id": "04bd6fc6-78da-497f-9d9c-72fe2268bf39",
+  "nome": "Polyscias balfouriana",
+  "rhs_id": "217867",
+  "titolo": "Polyscias balfouriana 'Marginata'",
+  "tipo_pagina": "cultivar",
+  "altre": []
+ },
+ {
+  "taxon_id": "f3d52495-0775-40f5-8112-f47af8a75cf0",
+  "nome": "Dasiphora arbuscula",
+  "rhs_id": "107698",
+  "titolo": "Potentilla arbuscula 'Beesii'",
+  "tipo_pagina": "cultivar",
+  "altre": []
+ },
+ {
+  "taxon_id": "abb1fa66-ba0c-4bcf-b5eb-294a43359a53",
+  "nome": "Callianthe striata",
+  "rhs_id": "25983",
+  "titolo": "Abutilon striatum var. thompsonii",
+  "tipo_pagina": "specie",
+  "altre": []
+ },
+ {
+  "taxon_id": "873049aa-9f58-4f9c-a3c5-97fcc7320416",
+  "nome": "Callianthe vexillaria",
+  "rhs_id": "184903",
+  "titolo": "Abutilon vexillarium",
+  "tipo_pagina": "specie",
+  "altre": []
+ },
+ {
+  "taxon_id": "7f0b8a88-1a3c-4328-84ed-91e24bc023d2",
+  "nome": "Corylopsis coreana",
+  "rhs_id": "65789",
+  "titolo": "Corylopsis coreana",
+  "tipo_pagina": "specie",
+  "altre": []
+ },
+ {
+  "taxon_id": "b32002bf-9a46-4f69-a8f2-757828e588d5",
+  "nome": "Corylopsis yunnanensis",
+  "rhs_id": "214705",
+  "titolo": "Corylopsis yunnanensis",
+  "tipo_pagina": "specie",
+  "altre": []
+ },
+ {
+  "taxon_id": "d8eb0ef0-2bbb-45c3-86eb-c770facd37c1",
+  "nome": "Davallia fejeensis",
+  "rhs_id": "5360",
+  "titolo": "Davallia fejeensis",
+  "tipo_pagina": "specie",
+  "altre": []
+ },
+ {
+  "taxon_id": "94a529a5-cb26-42e9-be07-f384217ac924",
+  "nome": "Desfontainia fulgens",
+  "rhs_id": "323853",
+  "titolo": "Desfontainia hookeri",
+  "tipo_pagina": "specie",
+  "altre": []
+ },
+ {
+  "taxon_id": "cecf2ae1-3034-454d-9a26-aea5cd1a2595",
+  "nome": "Eranthis cilicica",
+  "rhs_id": "41736",
+  "titolo": "Eranthis cilicica",
+  "tipo_pagina": "specie",
+  "altre": []
+ },
+ {
+  "taxon_id": "d518ee33-1b2d-4a78-a121-3dcf51f41c98",
+  "nome": "Lycoris traubii",
+  "rhs_id": "294263",
+  "titolo": "Lycoris traubii",
+  "tipo_pagina": "specie",
+  "altre": []
+ },
+ {
+  "taxon_id": "afeb29a6-d691-4cfa-9082-3c9db124be22",
+  "nome": "Lamium argentatum",
+  "rhs_id": "33346",
+  "titolo": "Galeobdolon argentatum",
+  "tipo_pagina": "specie",
+  "altre": []
+ },
+ {
+  "taxon_id": "1c3ee9ac-16fa-4c02-93aa-1f6e74f114ef",
+  "nome": "Lippia citriodora",
+  "rhs_id": "80219",
+  "titolo": "Lippia citriodora",
+  "tipo_pagina": "specie",
+  "altre": []
+ },
+ {
+  "taxon_id": "cdb71840-062c-4d54-880a-d6156173b0d5",
+  "nome": "Nerium indicum",
+  "rhs_id": "331593",
+  "titolo": "Nerium indicum",
+  "tipo_pagina": "specie",
+  "altre": []
+ },
+ {
+  "taxon_id": "369e21c8-3cc3-417b-84bf-e955c738e56b",
+  "nome": "Brahea salvadorensis",
+  "rhs_id": "204813",
+  "titolo": "Brahea salvadorensis",
+  "tipo_pagina": "specie",
+  "altre": []
+ },
+ {
+  "taxon_id": "5b067e83-c2df-413c-b8fc-7f07acf54e69",
+  "nome": "Lophozonia macrocarpa",
+  "rhs_id": "297530",
+  "titolo": "Nothofagus macrocarpa",
+  "tipo_pagina": "specie",
+  "altre": []
+ },
+ {
+  "taxon_id": "22e84396-16f7-4a91-a409-1c2ca3876a94",
+  "nome": "Ludwigia hexapetala",
+  "rhs_id": "88071",
+  "titolo": "Ludwigia hexapetala",
+  "tipo_pagina": "specie",
+  "altre": []
+ },
+ {
+  "taxon_id": "a6ad265e-8b5b-4c25-86f3-593e6f4edf4e",
+  "nome": "Arisaema japonicum",
+  "rhs_id": "21087",
+  "titolo": "Arisaema japonicum Komarov",
+  "tipo_pagina": "specie",
+  "altre": []
+ },
+ {
+  "taxon_id": "df911198-59e0-4ef0-95ed-60bfc6757d97",
+  "nome": "Anthemis cretica",
+  "rhs_id": "88180",
+  "titolo": "Anthemis cretica subsp. cupaniana",
+  "tipo_pagina": "specie",
+  "altre": []
+ },
+ {
+  "taxon_id": "9bb75d3c-300f-48f3-a4c7-a067d1db0258",
+  "nome": "Myoporum acuminatum",
+  "rhs_id": "24320",
+  "titolo": "Myoporum acuminatum",
+  "tipo_pagina": "specie",
+  "altre": []
+ },
+ {
+  "taxon_id": "24aebc9b-bb2b-40f7-b854-d3e418d60c0c",
+  "nome": "Fraxinus biltmoreana",
+  "rhs_id": "32934",
+  "titolo": "Fraxinus biltmoreana",
+  "tipo_pagina": "specie",
+  "altre": []
+ },
+ {
+  "taxon_id": "6e3e9e7e-1fef-4a38-ba26-1d520ce8762c",
+  "nome": "Hesperocyparis pygmaea",
+  "rhs_id": "544674",
+  "titolo": "Hesperocyparis pygmaea",
+  "tipo_pagina": "specie",
+  "altre": []
+ }
+]
