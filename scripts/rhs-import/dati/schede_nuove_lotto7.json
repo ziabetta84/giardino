@@ -1,0 +1,74 @@
+{
+  "Anchusa leptophylla": {
+    "forma": "erbacea",
+    "ciclo_vitale": "biennale",
+    "descrizione": "Buglossa della famiglia delle Boraginacee, diffusa dall'Europa sud-orientale fino al Caucaso. È di solito biennale, a volte perenne per qualche anno: il primo anno forma una rosetta di foglie strette e ruvide, il secondo alza fusti cespugliosi, alti fino a un metro, ricoperti di spighe di piccoli fiori azzurri. La fioritura è lunga e generosa, da metà estate fino ai primi geli, e attira api e altri impollinatori. Vuole pieno sole e un terreno mediamente fertile, fresco ma ben drenato; si adatta a terreni sia acidi sia calcarei.",
+    "potatura": "a fioritura finita si tagliano alla base i fusti vecchi",
+    "propagazione": "per seme a fine inverno o inizio primavera, a 13-16 °C; anche per talea basale in primavera o per talea di radice in inverno",
+    "parassiti": "Parassiti: generalmente esente da parassiti; Malattie: può essere soggetta a oidio"
+  },
+  "Araiostegia parvipinnata": {
+    "forma": "erbacea",
+    "ciclo_vitale": "perenne",
+    "descrizione": "Felce della famiglia delle Davalliacee, originaria della Cina meridionale e centrale. È una specie decidua, che forma piccoli cespi alti fino a 50 cm di fronde triangolari, verde brillante, finemente divise in segmenti piccoli, ovati e profondamente lobati: un fogliame leggero, quasi di pizzo. È rustica solo in parte e soffre soprattutto l'umidità d'inverno. In giardino vuole un terreno ghiaioso, ricco di humus e ben drenato, al sole o a mezz'ombra, in un posto riparato; in serra fredda si coltiva in un miscuglio di terra, carbone di legna e scaglie di calcare, con buona luce, aria asciutta, annaffiature scarse e un concime diluito a metà ogni mese.",
+    "potatura": "non richiede potatura; si possono togliere le fronde vecchie e secche",
+    "propagazione": "per divisione",
+    "parassiti": "Parassiti: generalmente esente da parassiti; Malattie: generalmente esente da malattie"
+  },
+  "Brassia angusta": {
+    "forma": "orchidea",
+    "ciclo_vitale": "perenne",
+    "descrizione": "Orchidea epifita della famiglia delle Orchidacee, originaria del Sud America settentrionale e orientale. Ha pseudobulbi ovali, in parte avvolti da guaine fogliari verdi, e foglie ellittiche verde scuro lunghe fino a 40 cm. In primavera porta uno stelo arcuato, lungo circa 40 cm, con 7-11 fiori larghi intorno ai 5 cm, gialli o verdi macchiati di rosso porpora, con petali e sepali lunghi e sottili: la forma ricorda un ragno e attira le vespe che li impollinano. Si coltiva in casa o in serra, in un composto per orchidee a base di corteccia con ghiaino, sfagno o fibra di cocco, con luce viva ma filtrata, lontano dal sole diretto e dalle fonti di calore, tra i 15 °C della notte e i 25 °C del giorno. Si annaffia quando il vaso diventa leggero, senza lasciare acqua nel sottovaso, e si concima regolarmente durante la crescita; d'inverno acqua e concime si riducono. Le radici aeree sono normali e non vanno tagliate.",
+    "potatura": "non richiede potatura",
+    "propagazione": "per divisione delle piante adulte che hanno riempito il vaso, lasciando almeno tre pseudobulbi vecchi a ogni porzione",
+    "parassiti": "Parassiti: può essere soggetta a cocciniglie farinose, afidi e cocciniglie; Malattie: generalmente esente da malattie"
+  },
+  "Chrysogonum australe": {
+    "forma": "erbacea",
+    "ciclo_vitale": "perenne",
+    "descrizione": "Pianta perenne tappezzante della famiglia delle Asteracee, originaria degli Stati Uniti sud-orientali. Semisempreverde, si allarga con stoloni striscianti in tappeti alti al più 25 cm, di foglie verde scuro, dentate e pelose. Dall'inizio della primavera fino a fine estate porta su steli ramificati fiori solitari a stella, gialli. È un buon coprisuolo per la mezz'ombra luminosa, sotto arbusti e rose o sulle scarpate. Vuole un terreno fresco ma ben drenato, ricco di humus, al sole o a mezz'ombra.",
+    "potatura": "non richiede potatura",
+    "propagazione": "per divisione o separando gli stoloni radicati, in primavera o in autunno",
+    "parassiti": "Parassiti: generalmente esente da parassiti; Malattie: generalmente esente da malattie"
+  },
+  "Conophytum longibracteatum": {
+    "forma": "succulenta",
+    "ciclo_vitale": "perenne",
+    "descrizione": "Piccola succulenta della famiglia delle Aizoacee, originaria dell'Africa australe. Ogni pianta è fatta di due foglie molto carnose, grigio verdi e saldate alla base, e col tempo forma cuscinetti alti pochi centimetri. A fine estate, da una fessura tra le foglie, spunta un fiore giallo brillante, simile a una margherita, largo circa 3 cm. Si coltiva in serra o in vaso, in piena luce e in aria asciutta, in un miscuglio di due parti di sabbia grossa, due di terra e una di terriccio di foglie. Si annaffia poco durante la crescita e si tiene del tutto all'asciutto nel resto dell'anno; non ha bisogno di concime.",
+    "potatura": "non richiede potatura",
+    "propagazione": "per seme con un leggero calore e umidità alta, da ridurre dopo la germinazione, o separando i getti laterali",
+    "parassiti": "Parassiti: può essere soggetta ad afidi; Malattie: generalmente esente da malattie"
+  },
+  "Cyperus haspan": {
+    "forma": "graminacea",
+    "ciclo_vitale": "perenne",
+    "descrizione": "Ciperacea delle zone umide tropicali e subtropicali, parente del papiro. Forma cespi compatti, alti fino a 1,2 m, di foglie strette, e in cima agli steli porta ombrelle arrotondate di molte piccole spighe brune su peduncoli lunghi; nella varietà viviparus le spighe producono nuove piantine. Nei climi caldi si coltiva all'aperto come pianta palustre, sul bordo degli stagni o nel terreno sempre bagnato; dove gela si tiene in vaso in casa o in serra, in un terriccio con terra, con luce viva e filtrata. D'estate si annaffia abbondantemente, si mantiene alta l'umidità dell'aria e si concima ogni mese con un concime equilibrato.",
+    "potatura": "in autunno si tagliano le parti secche",
+    "propagazione": "per seme in primavera, a 18-21 °C, in un terriccio sempre umido, o per divisione in primavera",
+    "parassiti": "Parassiti: generalmente esente da parassiti; Malattie: generalmente esente da malattie"
+  },
+  "Galanthus alpinus": {
+    "forma": "bulbosa",
+    "ciclo_vitale": "perenne",
+    "descrizione": "Bucaneve della famiglia delle Amarillidacee, originario del Caucaso e delle regioni vicine; nei vivai si trova spesso sotto il nome di Galanthus caucasicus. Forma ciuffi di foglie larghe, a nastro, di un verde glauco, e fiori bianchi relativamente grandi e globosi, con i segmenti interni macchiati di verde all'apice in modo variabile. Fiorisce di solito a fine inverno; alcune forme, come quella detta hiemalis, fioriscono già da fine autunno all'inizio dell'inverno. Vuole un terreno ricco di humus, fresco ma ben drenato, che non si secchi d'estate, al sole o a mezz'ombra; sta bene nei bordi, ai piedi di arbusti e rose e nel giardino roccioso.",
+    "potatura": "non richiede potatura",
+    "propagazione": "per divisione dei cespi quando il fogliame ingiallisce",
+    "parassiti": "Parassiti: può essere soggetto alla mosca dei narcisi; Malattie: può essere soggetto alla muffa grigia del bucaneve"
+  },
+  "Hylotelephium maximum subsp. ruprechtii": {
+    "forma": "succulenta",
+    "ciclo_vitale": "perenne",
+    "descrizione": "Borracina della famiglia delle Crassulacee, originaria dell'Europa nord-orientale, nota anche come Sedum ruprechtii. Forma cespi alti circa 40 cm di fusti rosati con foglie carnose e arrotondate, grigio porpora sfumate di rosa. Da fine estate all'autunno porta in cima ai fusti teste piatte di piccoli fiori bianco giallastri tinti di rosa, molto visitati dalle api. Vuole pieno sole e un terreno mediamente fertile e ben drenato, da neutro a leggermente calcareo; sopporta bene la siccità ed è adatta al giardino di ghiaia, al giardino roccioso, ai bordi e ai vasi.",
+    "potatura": "per piante più compatte, a fine maggio si accorciano di metà i fusti nuovi; altrimenti si tagliano dopo la fioritura o a fine inverno, prima della ripresa; le infiorescenze secche si possono lasciare durante l'inverno",
+    "propagazione": "per divisione in primavera o per talea erbacea dei getti senza fiori a inizio estate",
+    "parassiti": "Parassiti: può essere soggetta a lumache, limacce e oziorrinco; Malattie: può essere soggetta a marciumi del colletto e delle radici nei terreni bagnati, o a oidio in quelli molto asciutti"
+  },
+  "Magnolia maudiae var. platypetala": {
+    "forma": "albero",
+    "ciclo_vitale": "perenne",
+    "descrizione": "Magnolia sempreverde della famiglia delle Magnoliacee, originaria della Cina meridionale, nota anche come Michelia platypetala. È un grande albero dalla chioma allargata, alto fino a 12 m, con foglie grandi, coriacee, verde scuro. In primavera e in estate porta grandi fiori bianchi e profumati, con antere rosso rosato ben visibili all'apertura. Vuole un terreno fresco ma ben drenato, da neutro ad acido, al sole o a mezz'ombra, riparato dai venti freddi: le gelate tardive possono rovinare i boccioli.",
+    "potatura": "basta una potatura molto leggera: a fine inverno o inizio primavera si tolgono i rami secchi, malati o danneggiati e quelli che si incrociano o guastano la forma",
+    "propagazione": "per seme o per talea semilegnosa",
+    "parassiti": "Parassiti: può essere soggetta a cocciniglie, alla cocciniglia dell'ippocastano e a miridi; Malattie: può essere soggetta a cancro rosso (Nectria), Phytophthora, muffa grigia, armillaria, virus e maculature fogliari"
+  }
+}

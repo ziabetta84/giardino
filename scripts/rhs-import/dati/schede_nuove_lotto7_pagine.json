@@ -1,0 +1,74 @@
+[
+ {
+  "taxon_id": "f5397a04-56e8-4e06-851e-a0b7832007b5",
+  "nome": "Anchusa leptophylla",
+  "rhs_id": "523367",
+  "titolo": "Anchusa leptophylla W.D.J.Koch",
+  "tipo_pagina": "specie",
+  "altre": []
+ },
+ {
+  "taxon_id": "78701c79-2adc-4b0d-ac15-d8a7a2bf2d9a",
+  "nome": "Araiostegia parvipinnata",
+  "rhs_id": "283774",
+  "titolo": "Araiostegia parvipinnata",
+  "tipo_pagina": "specie",
+  "altre": []
+ },
+ {
+  "taxon_id": "d7ad1c36-2211-4f29-9040-e9ea2a88fa7e",
+  "nome": "Brassia angusta",
+  "rhs_id": "204832",
+  "titolo": "Brassia angusta",
+  "tipo_pagina": "specie",
+  "altre": []
+ },
+ {
+  "taxon_id": "97ac8920-3626-4dcd-91e3-1de7056f4bd9",
+  "nome": "Chrysogonum australe",
+  "rhs_id": "102727",
+  "titolo": "Chrysogonum australe",
+  "tipo_pagina": "specie",
+  "altre": []
+ },
+ {
+  "taxon_id": "26490088-172b-4bca-b6ce-a667bb700628",
+  "nome": "Conophytum longibracteatum",
+  "rhs_id": "214093",
+  "titolo": "Conophytum longibracteatum",
+  "tipo_pagina": "specie",
+  "altre": []
+ },
+ {
+  "taxon_id": "6e748e88-ec4f-4f69-884c-edb920098296",
+  "nome": "Cyperus haspan",
+  "rhs_id": "174710",
+  "titolo": "Cyperus haspan var. viviparus",
+  "tipo_pagina": "specie",
+  "altre": []
+ },
+ {
+  "taxon_id": "106eb508-4e04-4bde-b888-bca259890c40",
+  "nome": "Galanthus alpinus",
+  "rhs_id": "96582",
+  "titolo": "Galanthus caucasicus var. hiemalis Stern",
+  "tipo_pagina": "specie",
+  "altre": []
+ },
+ {
+  "taxon_id": "52c5b3fa-559f-4326-b22b-85a3b5c5326a",
+  "nome": "Hylotelephium maximum subsp. ruprechtii",
+  "rhs_id": "263542",
+  "titolo": "Sedum maximum subsp. ruprechtii",
+  "tipo_pagina": "specie",
+  "altre": []
+ },
+ {
+  "taxon_id": "4a915c4b-786f-4f7b-9bbc-a05a93df4555",
+  "nome": "Magnolia maudiae var. platypetala",
+  "rhs_id": "379019",
+  "titolo": "Magnolia maudiae var. platypetala",
+  "tipo_pagina": "specie",
+  "altre": []
+ }
+]
